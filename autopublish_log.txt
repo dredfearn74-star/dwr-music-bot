@@ -3152,3 +3152,19 @@
 [2026-11-28 10:48:07]    - DWR Music 2026-11-27 — REFUSED: this video was changed by something other than David's own upload (sha256 1cb5b6da28463c03... is not in media_manifest.csv and the file's latest commit is not an 'Add files via upload'). This is exactly how the 2026-09-05 stretched reel got published. NOTHING re-encodes David's exports - re-upload his original DaVinci export through GitHub's 'Add files via upload' and it will pass on its own.
 [2026-11-28 10:48:07] ====================================================================
 [2026-11-28 15:46:06] TOPUP queue was dry for 2026-11-28 — recycled motiveaf_every-good-habit-votes-for-who-you-re-becoming.jpg (first ran 2026-09-12, 77 days ago). 64 posts in the rotation.
+[2026-11-28 15:53:39] RETRY [DWR Music] 2026-11-25: attempt 1 of 3 (already live on: nothing yet)
+[2026-11-28 15:53:41] REFUSED [DWR Music] 2026-11-25 both: this video was changed by something other than David's own upload (sha256 6bc679f5c813d73e... is not in media_manifest.csv and the file's latest commit is not an 'Add files via upload'). This is exactly how the 2026-09-05 stretched reel got published. NOTHING re-encodes David's exports - re-upload his original DaVinci export through GitHub's 'Add files via upload' and it will pass on its own.
+[2026-11-28 15:53:41] RETRY [DWR Music] 2026-11-27: attempt 1 of 3 (already live on: nothing yet)
+[2026-11-28 15:53:42] REFUSED [DWR Music] 2026-11-27 both: this video was changed by something other than David's own upload (sha256 1cb5b6da28463c03... is not in media_manifest.csv and the file's latest commit is not an 'Add files via upload'). This is exactly how the 2026-09-05 stretched reel got published. NOTHING re-encodes David's exports - re-upload his original DaVinci export through GitHub's 'Add files via upload' and it will pass on its own.
+[2026-11-28 15:53:43]   first comment for 2026-11-28: Shirts: https://motiveaf.printify.me   (using the first_comment cell exactly as written)
+[2026-11-28 15:53:47]   Facebook post handed to Make.com (public route) for 2026-11-28: 1179462511909328_122169420999352686
+[2026-11-28 15:53:48]   no location on this row
+[2026-11-28 15:53:59]   first comment confirmed on Instagram too.
+[2026-11-28 15:53:59] POSTED [MotiveAF] 2026-11-28 both -> FB(make):1179462511909328_122169420999352686, IG:18182468323434287, igcmt:18115916546172389
+[2026-11-28 15:53:59] Queue updated (3 row(s) changed, 336 rows saved).
+[2026-11-28 15:53:59] 
+[2026-11-28 15:53:59] ====================================================================
+[2026-11-28 15:53:59] !! 2 POST(S) FAILED THIS RUN — this run is being marked FAILED on purpose
+[2026-11-28 15:53:59]    - DWR Music 2026-11-25 — REFUSED: this video was changed by something other than David's own upload (sha256 6bc679f5c813d73e... is not in media_manifest.csv and the file's latest commit is not an 'Add files via upload'). This is exactly how the 2026-09-05 stretched reel got published. NOTHING re-encodes David's exports - re-upload his original DaVinci export through GitHub's 'Add files via upload' and it will pass on its own.
+[2026-11-28 15:53:59]    - DWR Music 2026-11-27 — REFUSED: this video was changed by something other than David's own upload (sha256 1cb5b6da28463c03... is not in media_manifest.csv and the file's latest commit is not an 'Add files via upload'). This is exactly how the 2026-09-05 stretched reel got published. NOTHING re-encodes David's exports - re-upload his original DaVinci export through GitHub's 'Add files via upload' and it will pass on its own.
+[2026-11-28 15:53:59] ====================================================================
