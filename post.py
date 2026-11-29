@@ -1047,6 +1047,15 @@ def integrity_gate(url):
     is still refused. The 9:16 / square-pixel check (aspect_gate) runs
     before this, so size is always checked too. Do NOT reintroduce a
     "David must watch it" step.
+
+    2026-11-28 — DAVID UPLOADS NOTHING BY HAND, EVER (his order). His
+    exports are often over GitHub's limits (25 MB web upload, 100 MB push),
+    so the session pushes the reels itself. A session may only push a SIZE-
+    ONLY copy (no crop, no scale, no logo, same 1080x1920, same frame
+    count), checked frame-by-frame against his original (SSIM >= 0.985;
+    a 1.333 stretch scores ~0.73), and it adds that file's hash to
+    media_manifest.csv IN THE SAME COMMIT with the SSIM in the note.
+    Never ask David to drag a video or the manifest.
     """
     if not is_video(url):
         return ""
