@@ -3224,3 +3224,17 @@
 [2026-11-29 16:10:06] Nothing due today. Exiting cleanly.
 [2026-11-29 16:16:29] Nothing due today. Exiting cleanly.
 [2026-11-29 16:47:51] Nothing due today. Exiting cleanly.
+[2026-11-29 19:48:45]   first comment for 2026-11-29: https://youtu.be/JAv9wIRTHwU   (using the first_comment cell exactly as written)
+[2026-11-29 19:49:46]   Facebook post handed to Make.com (public route) for 2026-11-29: 1005176312649250
+[2026-11-29 19:49:48]   Facebook page tags don't survive the Make route — add them by hand: https://www.facebook.com/reel/1005176312649250
+[2026-11-29 19:49:48]   Instagram user tags: [{"username": "localsdsm"}]
+[2026-11-29 19:49:48]   Instagram collaborator invites: ['localsdsm']
+[2026-11-29 19:49:48]   no location on this row
+[2026-11-29 19:51:27]   first comment confirmed on Instagram too.
+[2026-11-29 19:51:27] POSTED [DWR Music] 2026-11-29 both -> FB(make):1005176312649250, IG:18102782222660205, igcmt:18151253833562427
+[2026-11-29 19:51:27] Queue updated (1 row(s) changed, 342 rows saved).
+[2026-11-29 19:51:27] 
+[2026-11-29 19:51:27] @ MENTIONS: 1 post(s) went out with the tags stripped by Facebook.
+[2026-11-29 19:51:27]    Facebook removes API Page-mentions until the app passes App Review.
+[2026-11-29 19:51:27]    Open each link and tag by hand (about 20 seconds each):
+[2026-11-29 19:51:27]    - 2026-11-29  Get On Up and Get Down - one of mine, back fo...  https://www.facebook.com/reel/1005176312649250  tag: 61579051274463
