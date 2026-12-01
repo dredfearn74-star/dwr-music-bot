@@ -3272,3 +3272,4 @@
 [2026-12-01 09:49:04]   Facebook post handed to Make.com (public route) for 2026-12-01: 1230451456819767_122143553721383638
 [2026-12-01 09:49:04] POSTED [Insulate Iowa] 2026-12-01 facebook -> FB(make):1230451456819767_122143553721383638
 [2026-12-01 09:49:04] Queue updated (1 row(s) changed, 343 rows saved).
+[2026-12-01 10:16:06] Nothing due today. Exiting cleanly.
