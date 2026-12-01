@@ -3245,3 +3245,15 @@
 [2026-11-30 04:39:23] Nothing due today. Exiting cleanly.
 [2026-11-30 09:48:35] Nothing due today. Exiting cleanly.
 [2026-11-30 10:48:21] Nothing due today. Exiting cleanly.
+[2026-11-30 19:48:36]   first comment for 2026-11-30: https://youtu.be/-GIJpohhkE4   (using the first_comment cell exactly as written)
+[2026-11-30 19:49:49]   Facebook post handed to Make.com (public route) for 2026-11-30: 2033862774666460
+[2026-11-30 19:49:50]   Facebook page tags don't survive the Make route — add them by hand: https://www.facebook.com/reel/2033862774666460
+[2026-11-30 19:49:50]   no location on this row
+[2026-11-30 19:51:34]   first comment confirmed on Instagram too.
+[2026-11-30 19:51:34] POSTED [DWR Music] 2026-11-30 both -> FB(make):2033862774666460, IG:18393751231238219, igcmt:17914351455590330
+[2026-11-30 19:51:34] Queue updated (1 row(s) changed, 342 rows saved).
+[2026-11-30 19:51:34] 
+[2026-11-30 19:51:34] @ MENTIONS: 1 post(s) went out with the tags stripped by Facebook.
+[2026-11-30 19:51:34]    Facebook removes API Page-mentions until the app passes App Review.
+[2026-11-30 19:51:34]    Open each link and tag by hand (about 20 seconds each):
+[2026-11-30 19:51:34]    - 2026-11-30  Everything Is Beautiful - an original, played...  https://www.facebook.com/reel/2033862774666460  tag: 100063105555934, 61576707766244, 100090279583998
