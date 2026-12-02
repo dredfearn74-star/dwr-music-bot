@@ -3285,3 +3285,4 @@
 [2026-12-01 19:50:37] Queue updated (1 row(s) changed, 343 rows saved).
 [2026-12-01 20:48:51] Nothing due today. Exiting cleanly.
 [2026-12-02 06:30:29] TOPUP queue was dry for 2026-12-02 — recycled motiveaf_gps-says-move-you-re-buffering.jpg (first ran 2026-09-15, 78 days ago). 64 posts in the rotation.
+[2026-12-02 06:41:54] Nothing due today. Exiting cleanly.
