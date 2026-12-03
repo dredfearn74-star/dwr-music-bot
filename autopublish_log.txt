@@ -3317,3 +3317,9 @@
 [2026-12-02 20:48:27] Nothing due today. Exiting cleanly.
 [2026-12-03 09:48:35] Nothing due today. Exiting cleanly.
 [2026-12-03 10:39:06] TOPUP queue was dry for 2026-12-03 — recycled motiveaf_stop-faking-work-work.jpg (first ran 2026-09-21, 73 days ago). 64 posts in the rotation.
+[2026-12-03 10:49:23]   first comment for 2026-12-03: Shirts: https://motiveaf.printify.me   (using the first_comment cell exactly as written)
+[2026-12-03 10:49:28]   Facebook post handed to Make.com (public route) for 2026-12-03: 1179462511909328_122170992291352686
+[2026-12-03 10:49:28]   no location on this row
+[2026-12-03 10:49:39]   first comment confirmed on Instagram too.
+[2026-12-03 10:49:39] POSTED [MotiveAF] 2026-12-03 both -> FB(make):1179462511909328_122170992291352686, IG:18222661087355535, igcmt:17996663238070330
+[2026-12-03 10:49:39] Queue updated (1 row(s) changed, 345 rows saved).
