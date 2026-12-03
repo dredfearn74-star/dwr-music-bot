@@ -1,0 +1,4 @@
+Posts that went out but had their @ mentions stripped by Facebook.
+Open each and add the tags by hand. This file is rewritten every run.
+
+2026-12-02  Sangria (Blake Shelton cover) with Brian Jame...  https://www.facebook.com/reel/1827249681824413  tag: 110966485223915

@@ -3300,3 +3300,17 @@
 [2026-12-02 16:08:57] Nothing due today. Exiting cleanly.
 [2026-12-02 16:47:39] Nothing due today. Exiting cleanly.
 [2026-12-02 17:24:29] Nothing due today. Exiting cleanly.
+[2026-12-02 19:48:41]   first comment for 2026-12-02: https://www.youtube.com/@dwredfearnmusic   (using the first_comment cell exactly as written)
+[2026-12-02 19:49:19]   Facebook post handed to Make.com (public route) for 2026-12-02: 1827249681824413
+[2026-12-02 19:49:20]   Facebook page tags don't survive the Make route — add them by hand: https://www.facebook.com/reel/1827249681824413
+[2026-12-02 19:49:20]   Instagram user tags: [{"username": "brian_james_515 @murphandmaryspub"}]
+[2026-12-02 19:49:20]   no location on this row
+[2026-12-02 19:49:20]   Instagram refused the user tags ({"error":{"message":"Invalid user id","code":110,"type":"OAuthException","error_subcode":2207018,"is_transient":false,"error_user_msg":"The following user(s) ca); retrying without them so the post still goes out.
+[2026-12-02 19:49:58]   first comment confirmed on Instagram too.
+[2026-12-02 19:49:58] POSTED [DWR Music] 2026-12-02 both -> FB(make):1827249681824413, IG:18144491899618700, igcmt:18150732430573418
+[2026-12-02 19:49:58] Queue updated (1 row(s) changed, 344 rows saved).
+[2026-12-02 19:49:58] 
+[2026-12-02 19:49:58] @ MENTIONS: 1 post(s) went out with the tags stripped by Facebook.
+[2026-12-02 19:49:58]    Facebook removes API Page-mentions until the app passes App Review.
+[2026-12-02 19:49:58]    Open each link and tag by hand (about 20 seconds each):
+[2026-12-02 19:49:58]    - 2026-12-02  Sangria (Blake Shelton cover) with Brian Jame...  https://www.facebook.com/reel/1827249681824413  tag: 110966485223915
