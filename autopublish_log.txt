@@ -3316,3 +3316,4 @@
 [2026-12-02 19:49:58]    - 2026-12-02  Sangria (Blake Shelton cover) with Brian Jame...  https://www.facebook.com/reel/1827249681824413  tag: 110966485223915
 [2026-12-02 20:48:27] Nothing due today. Exiting cleanly.
 [2026-12-03 09:48:35] Nothing due today. Exiting cleanly.
+[2026-12-03 10:39:06] TOPUP queue was dry for 2026-12-03 — recycled motiveaf_stop-faking-work-work.jpg (first ran 2026-09-21, 73 days ago). 64 posts in the rotation.
