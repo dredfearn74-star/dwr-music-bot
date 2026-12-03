@@ -3323,3 +3323,4 @@
 [2026-12-03 10:49:39]   first comment confirmed on Instagram too.
 [2026-12-03 10:49:39] POSTED [MotiveAF] 2026-12-03 both -> FB(make):1179462511909328_122170992291352686, IG:18222661087355535, igcmt:17996663238070330
 [2026-12-03 10:49:39] Queue updated (1 row(s) changed, 345 rows saved).
+[2026-12-03 10:55:01] Nothing due today. Exiting cleanly.
