@@ -3346,3 +3346,7 @@
 [2026-12-03 20:05:05] Nothing due today. Exiting cleanly.
 [2026-12-03 20:35:56] Nothing due today. Exiting cleanly.
 [2026-12-03 20:50:37] Nothing due today. Exiting cleanly.
+[2026-12-04 09:51:01]   first comment for 2026-12-04: Free estimate: https://insulateiowallc.com/?src=facebook#estimate   (using the first_comment cell exactly as written)
+[2026-12-04 09:51:04]   Facebook post handed to Make.com (public route) for 2026-12-04: 1230451456819767_122144132163383638
+[2026-12-04 09:51:04] POSTED [Insulate Iowa] 2026-12-04 facebook -> FB(make):1230451456819767_122144132163383638
+[2026-12-04 09:51:04] Queue updated (1 row(s) changed, 359 rows saved).
