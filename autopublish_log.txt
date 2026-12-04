@@ -3351,3 +3351,4 @@
 [2026-12-04 09:51:04] POSTED [Insulate Iowa] 2026-12-04 facebook -> FB(make):1230451456819767_122144132163383638
 [2026-12-04 09:51:04] Queue updated (1 row(s) changed, 359 rows saved).
 [2026-12-04 10:50:21] Nothing due today. Exiting cleanly.
+[2026-12-04 16:05:17] TOPUP queue was dry for 2026-12-04 — recycled motiveaf_not-bad-just-new-practice.jpg (first ran 2026-09-23, 72 days ago). 64 posts in the rotation.
