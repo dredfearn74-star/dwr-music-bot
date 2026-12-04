@@ -1,3 +1,5 @@
 Touch this file to run the tag check.
 Requested 2026-08-17: find out why the @ mentions work on some posts and not others.
 Publishes nothing.
+
+Run 2026-12-04: Page Mentions just added to DWR Social Bot (standard access). Does the API tag now? Also registers the API call Meta needs before App Review. Publishes nothing.
