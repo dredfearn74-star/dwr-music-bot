@@ -3380,3 +3380,4 @@
 [2026-12-05 03:50:27] Nothing due today. Exiting cleanly.
 [2026-12-05 09:49:35] Nothing due today. Exiting cleanly.
 [2026-12-05 10:49:41] Nothing due today. Exiting cleanly.
+[2026-12-05 15:57:30] TOPUP queue was dry for 2026-12-05 — recycled motiveaf_imagine-explaining-to-future-you-why-you-didn-t.jpg (first ran 2026-09-24, 72 days ago). 64 posts in the rotation.
