@@ -3373,3 +3373,4 @@
 [2026-12-04 19:52:18]    Facebook removes API Page-mentions until the app passes App Review.
 [2026-12-04 19:52:18]    Open each link and tag by hand (about 20 seconds each):
 [2026-12-04 19:52:18]    - 2026-12-04  Wagon Wheel with my daughter Abby at the Plea...  https://www.facebook.com/reel/1723424195807668  tag: 100063588653245
+[2026-12-04 20:49:38] Nothing due today. Exiting cleanly.
