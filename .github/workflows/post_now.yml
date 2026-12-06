@@ -71,6 +71,15 @@ jobs:
           done
           echo "::warning::ffmpeg would not install. Posting anyway; the 9:16 reel aspect gate is skipped for this run."
 
+      # ---- MOTIVEAF FLOOR, ON EVERY POSTER RUN (added 2026-12-06) ----------
+      # motiveaf_topup.yml runs once a day and GitHub sometimes never fires it
+      # (6 Dec 2026: no run at all, MotiveAF went silent until fixed by hand).
+      # So every poster run checks too. topup.py only APPENDS, and only when
+      # MotiveAF has no row dated today (US Central), so repeat runs are no-ops.
+      - name: Make sure MotiveAF has something to post today
+        continue-on-error: true
+        run: python topup.py
+
       - name: Preview what would go out
         run: |
           python - <<'PY'

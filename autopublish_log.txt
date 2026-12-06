@@ -3403,3 +3403,5 @@
 [2026-12-06 03:31:06] Nothing due today. Exiting cleanly.
 [2026-12-06 09:48:42] Nothing due today. Exiting cleanly.
 [2026-12-06 10:48:44] Nothing due today. Exiting cleanly.
+[2026-12-06 12:21:51] TOPUP queue was dry for 2026-12-06 — recycled motiveaf_fewer-excuses-more-receipts.jpg (first ran 2026-09-26, 71 days ago). 64 posts in the rotation.
+[2026-12-06 13:08:03] TOPUP MotiveAF already has a row for 2026-12-06 (status QUEUED). Standing down.
