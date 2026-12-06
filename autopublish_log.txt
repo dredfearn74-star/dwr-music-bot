@@ -3405,3 +3405,10 @@
 [2026-12-06 10:48:44] Nothing due today. Exiting cleanly.
 [2026-12-06 12:21:51] TOPUP queue was dry for 2026-12-06 — recycled motiveaf_fewer-excuses-more-receipts.jpg (first ran 2026-09-26, 71 days ago). 64 posts in the rotation.
 [2026-12-06 13:08:03] TOPUP MotiveAF already has a row for 2026-12-06 (status QUEUED). Standing down.
+[2026-12-06 13:10:10] TOPUP MotiveAF already has a row for 2026-12-06 (status QUEUED). Standing down.
+[2026-12-06 13:10:11]   first comment for 2026-12-06: Shirts: https://motiveaf.printify.me   (using the first_comment cell exactly as written)
+[2026-12-06 13:10:15]   Facebook post handed to Make.com (public route) for 2026-12-06: 1179462511909328_122171972061352686
+[2026-12-06 13:10:15]   no location on this row
+[2026-12-06 13:10:30]   first comment confirmed on Instagram too.
+[2026-12-06 13:10:30] POSTED [MotiveAF] 2026-12-06 both -> FB(make):1179462511909328_122171972061352686, IG:18122317139040407, igcmt:18486138394115548
+[2026-12-06 13:10:30] Queue updated (1 row(s) changed, 373 rows saved).
