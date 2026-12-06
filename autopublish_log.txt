@@ -3396,3 +3396,4 @@
 [2026-12-05 19:52:08]   first comment confirmed on Instagram too.
 [2026-12-05 19:52:08] POSTED [DWR Music] 2026-12-05 both -> FB(make):1624596256023235, IG:18118740947586433, igcmt:18091941401710361
 [2026-12-05 19:52:08] Queue updated (1 row(s) changed, 366 rows saved).
+[2026-12-05 20:49:34] Nothing due today. Exiting cleanly.
