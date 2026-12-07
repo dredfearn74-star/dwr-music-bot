@@ -3435,3 +3435,5 @@
 [2026-12-06 19:50:54]    Facebook removes API Page-mentions until the app passes App Review.
 [2026-12-06 19:50:54]    Open each link and tag by hand (about 20 seconds each):
 [2026-12-06 19:50:54]    - 2026-12-06  Me and Julio (Paul Simon), live in Ames. I'm ...  https://www.facebook.com/reel/1186271780751883  tag: 61555699196814, 100063588653245
+[2026-12-06 20:48:54] TOPUP MotiveAF already has a row for 2026-12-06 (status POSTED). Standing down.
+[2026-12-06 20:48:54] Nothing due today. Exiting cleanly.
