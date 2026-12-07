@@ -517,6 +517,10 @@ def make_post_landed(ver, page_id, tok, caption, is_vid, window_min=20):
 FORMAT_FEED = "feed"
 FORMAT_STORY = "story"
 
+# Brands whose video reels ALSO go up as an Instagram story, automatically,
+# right after the reel publishes. David, 2026-12-07 — DWR Music only.
+AUTO_STORY_BRANDS = {"DWR Music"}
+
 
 def row_format(row):
     """Read the `format` cell. Blank, missing or unknown -> a normal feed post.
@@ -1981,6 +1985,25 @@ def main():
                         except Exception as ie:
                             log(f"  Instagram first comment failed (the post itself is fine): {ie}")
                             needs_comment.append(f"{due}  IG  {comment_link}")
+            # AUTO STORY — David, 2026-12-07: "every single reel that we post for DWR
+            # music should be turned into a story... automatic." Once the reel is live
+            # on Instagram, the same video goes up as an Instagram story. Marked "IGS"
+            # in posted_to so a retry never posts the story twice. A story failure is a
+            # warning only: the reel itself is already live and must not be retried.
+            # (Facebook story is not attempted: the Graph app is in dev mode, so
+            # anything it publishes straight to Facebook is admin-only/hidden.)
+            if (not is_story and AUTO_STORY_BRANDS and (row.get("brand") or "").strip() in AUTO_STORY_BRANDS
+                    and is_video(media) and "IG" in done_platforms(row)
+                    and "IGS" not in done_platforms(row)):
+                try:
+                    igid_s = (cfg.get("ig_user_id") or "").strip() or resolve_ig(ver, cfg.get("fb_page_id", "").strip(), post_tok)
+                    sid = ig_story(ver, igid_s, post_tok, media)
+                    res.append("IGstory:" + str(sid))
+                    mark_done(row, "IGS")
+                    log(f"  auto Instagram STORY published for the {due} reel.")
+                except Exception as se:
+                    log(f"  AUTO STORY FAILED for {due} (the reel itself is live and fine): {se}")
+                    failures.append(f"{row.get('brand')} {due} — reel is live, but its Instagram story failed: {se}")
             row["status"] = "POSTED"; changed += 1
             log(f"POSTED [{row.get('brand')}] {due} {plat} -> {', '.join(res) or '(nothing matched platform)'}")
         except Exception as e:
