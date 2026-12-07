@@ -3437,3 +3437,5 @@
 [2026-12-06 19:50:54]    - 2026-12-06  Me and Julio (Paul Simon), live in Ames. I'm ...  https://www.facebook.com/reel/1186271780751883  tag: 61555699196814, 100063588653245
 [2026-12-06 20:48:54] TOPUP MotiveAF already has a row for 2026-12-06 (status POSTED). Standing down.
 [2026-12-06 20:48:54] Nothing due today. Exiting cleanly.
+[2026-12-07 02:33:04] TOPUP queue was dry for 2026-12-07 — recycled motiveaf_quit-early-goals-move-further-coincidence-no.jpg (first ran 2026-09-27, 71 days ago). 64 posts in the rotation.
+[2026-12-07 02:33:04] Nothing due today. Exiting cleanly.
