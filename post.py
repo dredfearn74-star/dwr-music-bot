@@ -521,6 +521,13 @@ FORMAT_STORY = "story"
 # right after the reel publishes. David, 2026-12-07 — DWR Music only.
 AUTO_STORY_BRANDS = {"DWR Music"}
 
+# Facebook auto-story switch. OFF until the DWR Social Bot Meta app is
+# PUBLISHED (Live). While it is Unpublished, anything this bot posts straight to
+# Facebook is visible to page admins only — a hidden story is worse than none.
+# Publishing is blocked on Meta Business Verification (David's documents,
+# started 2026-12-07). The day the app shows "Published", flip this to True.
+FB_AUTO_STORY = False
+
 
 def row_format(row):
     """Read the `format` cell. Blank, missing or unknown -> a normal feed post.
@@ -587,6 +594,28 @@ def fb_story(ver, pid, tok, media):
     graph_raise(p, "Facebook photo story publish")
     j = p.json()
     return j.get("post_id") or j.get("id") or photo_id
+
+
+def fb_video_story(ver, pid, tok, media):
+    """Publish a Facebook VIDEO story from a public video URL (Meta's 3-step
+    flow: start an upload session, have Meta pull the file from the URL, then
+    finish/publish). Needs a PAGE token. Returns the story post id."""
+    base = f"https://graph.facebook.com/{ver}"
+    r = requests.post(f"{base}/{pid}/video_stories",
+                      data={"upload_phase": "start", "access_token": tok}, timeout=60)
+    graph_raise(r, "Facebook video story start")
+    vid = r.json().get("video_id")
+    up = r.json().get("upload_url") or f"https://rupload.facebook.com/video-upload/{ver}/{vid}"
+    u = requests.post(up, headers={"Authorization": f"OAuth {tok}", "file_url": media}, timeout=600)
+    graph_raise(u, "Facebook video story upload")
+    for _ in range(40):
+        f = requests.post(f"{base}/{pid}/video_stories",
+                          data={"upload_phase": "finish", "video_id": vid, "access_token": tok}, timeout=120)
+        if f.ok and (f.json().get("success") or f.json().get("post_id")):
+            return f.json().get("post_id") or vid
+        time.sleep(8)
+    graph_raise(f, "Facebook video story finish")
+    raise RuntimeError(f"Facebook video story never finished processing: {f.text[:300]}")
 
 
 def resolve_ig_location(ver, loc, tok):
@@ -1990,8 +2019,7 @@ def main():
             # on Instagram, the same video goes up as an Instagram story. Marked "IGS"
             # in posted_to so a retry never posts the story twice. A story failure is a
             # warning only: the reel itself is already live and must not be retried.
-            # (Facebook story is not attempted: the Graph app is in dev mode, so
-            # anything it publishes straight to Facebook is admin-only/hidden.)
+            # Facebook story: see FB_AUTO_STORY (off until the Meta app is published).
             if (not is_story and AUTO_STORY_BRANDS and (row.get("brand") or "").strip() in AUTO_STORY_BRANDS
                     and is_video(media) and "IG" in done_platforms(row)
                     and "IGS" not in done_platforms(row)):
@@ -2004,6 +2032,17 @@ def main():
                 except Exception as se:
                     log(f"  AUTO STORY FAILED for {due} (the reel itself is live and fine): {se}")
                     failures.append(f"{row.get('brand')} {due} — reel is live, but its Instagram story failed: {se}")
+            if (FB_AUTO_STORY and not is_story and (row.get("brand") or "").strip() in AUTO_STORY_BRANDS
+                    and is_video(media) and "FB" in done_platforms(row)
+                    and "FBS" not in done_platforms(row) and cfg.get("fb_page_id")):
+                try:
+                    fsid = fb_video_story(ver, cfg["fb_page_id"].strip(), fb_tok, media)
+                    res.append("FBstory:" + str(fsid))
+                    mark_done(row, "FBS")
+                    log(f"  auto Facebook STORY published for the {due} reel.")
+                except Exception as fe:
+                    log(f"  AUTO FB STORY FAILED for {due} (the reel itself is live and fine): {fe}")
+                    failures.append(f"{row.get('brand')} {due} — reel is live, but its Facebook story failed: {fe}")
             row["status"] = "POSTED"; changed += 1
             log(f"POSTED [{row.get('brand')}] {due} {plat} -> {', '.join(res) or '(nothing matched platform)'}")
         except Exception as e:
