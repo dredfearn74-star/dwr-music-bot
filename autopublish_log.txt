@@ -3488,3 +3488,5 @@
 [2026-12-07 23:20:58] Nothing due today. Exiting cleanly.
 [2026-12-08 05:01:23] TOPUP queue was dry for 2026-12-08 — recycled motiveaf_message-from-future-you-you-figured-it-out.jpg (first ran 2026-09-29, 70 days ago). 64 posts in the rotation.
 [2026-12-08 05:01:23] Nothing due today. Exiting cleanly.
+[2026-12-08 05:23:41] TOPUP MotiveAF already has a row for 2026-12-08 (status QUEUED). Standing down.
+[2026-12-08 05:23:41] Nothing due today. Exiting cleanly.
