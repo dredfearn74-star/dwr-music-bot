@@ -79,6 +79,10 @@ Instagram makes links unclickable, so on Instagram say **"link in bio"**. Hashta
 on Instagram and almost none on Facebook — keep them to a handful of local, specific ones
 (`#DesMoines #IowaMusic #LiveMusic` plus the town), never a wall.
 
+**David's hard rules for every DWR caption (2026-12-08 / 12-09):**
+- **Nothing made up.** Only what is true and checkable: song, original or cover, venue, date, who played, where the link is. Never invent demand ("people keep asking for it"), crowd reactions, "fan favorite", packed rooms, upcoming releases, backstory or anyone's intent. If a line needs a fact David hasn't given, leave the line out.
+- **Always sign off with love**, in his voice, right before the hashtags — vary it: "Love y'all ❤️", "All the love ❤️", "Peace and love ✌️❤️", "Thank you so much, love you all ❤️", "Love you all so much ❤️". Never skip it.
+
 ### 6. Reels are the only Instagram format that reaches strangers
 A static photo on Instagram reaches roughly nobody outside the follower list. If it's going to
 Instagram and it could be a reel, make it a reel. Business Suite's own recommendation on the
