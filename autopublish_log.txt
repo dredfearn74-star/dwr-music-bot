@@ -3525,3 +3525,5 @@
 [2026-12-08 20:01:43] Nothing due today. Exiting cleanly.
 [2026-12-08 20:49:20] TOPUP MotiveAF already has a row for 2026-12-08 (status POSTED). Standing down.
 [2026-12-08 20:49:20] Nothing due today. Exiting cleanly.
+[2026-12-09 05:42:20] TOPUP queue was dry for 2026-12-09 — recycled motiveaf_pressure-makes-diamonds-shine.jpg (first ran 2026-09-30, 70 days ago). 64 posts in the rotation.
+[2026-12-09 05:42:21] Nothing due today. Exiting cleanly.
