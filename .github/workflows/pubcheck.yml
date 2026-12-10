@@ -37,3 +37,15 @@ jobs:
           git add last_failure.txt || true
           git commit -m "pubcheck: Facebook post NOT visible to the public [skip ci]" || true
           git push || true
+
+      # ---- HEALTHCHECKS.IO ALARM (added 2026-12-09) -------------------------
+      # GitHub can silently DROP scheduled runs (6 Dec 2026). A dropped run makes
+      # no noise, so this job checks in with healthchecks.io every time it runs.
+      # If no check-in arrives for a day, David's phone gets a ntfy push.
+      # A red run sends an immediate "fail" push too. Never blocks the job.
+      - name: Check in with the alarm (public check, OK)
+        if: success()
+        run: curl -fsS -m 10 --retry 3 https://hc-ping.com/67661b78-b498-4817-8385-31ed06a9e550 > /dev/null || true
+      - name: Check in with the alarm (public check, FAILED)
+        if: failure()
+        run: curl -fsS -m 10 --retry 3 https://hc-ping.com/67661b78-b498-4817-8385-31ed06a9e550/fail > /dev/null || true
