@@ -56,7 +56,7 @@ ig = (requests.get(f"{B}/{PAGE}", params={"fields": "instagram_business_account"
 print("DRY RUN" if DRY else "LIVE RUN", "| IG account", ig)
 
 fb_done = fb_fail = 0
-for v in pages(f"{B}/{PAGE}/video_reels", {"fields": "id,description,created_time,permalink_url", "limit": 100, "access_token": pt}):
+for v in pages(f"{B}/{PAGE}/video_reels", {"fields": "id,description,created_time,permalink_url", "limit": 25, "access_token": pt}):
     d = v.get("description") or ""
     n = fix(d)
     if n == d:
