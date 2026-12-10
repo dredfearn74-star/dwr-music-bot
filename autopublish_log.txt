@@ -3556,3 +3556,5 @@
 [2026-12-09 19:51:07]    Facebook removes API Page-mentions until the app passes App Review.
 [2026-12-09 19:51:07]    Open each link and tag by hand (about 20 seconds each):
 [2026-12-09 19:51:07]    - 2026-12-09  Everything Is Beautiful - an original I wrote...  https://www.facebook.com/reel/1477560141148410  tag: 100063105555934, 61576707766244, 100090279583998
+[2026-12-09 20:49:19] TOPUP MotiveAF already has a row for 2026-12-09 (status POSTED). Standing down.
+[2026-12-09 20:49:19] Nothing due today. Exiting cleanly.
