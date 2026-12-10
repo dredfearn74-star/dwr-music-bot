@@ -17,7 +17,7 @@ jobs:
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
         run: |
-          if grep -qi apply RUN_FIXMADEUP.txt; then export DRY=0; else export DRY=1; fi
+          if grep -qi apply RUN_FIXMADEUP.txt; then export DRY=0; export SKIP_IG=1; else export DRY=1; fi
           python3 fix_madeup.py 2>&1 | tee fix_madeup_report.txt
       - name: Commit report
         run: |

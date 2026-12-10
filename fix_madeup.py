@@ -85,8 +85,28 @@ for v in fb_items():
         else:
             fb_fail += 1; fb_manual.append((v.get("permalink_url"), n))
 
+# Facebook feed posts (the Make route posts reels as page posts; also photo posts like the Bevy's promos)
+for p in pages(f"{B}/{PAGE}/published_posts", {"fields": "id,message,created_time,permalink_url,message_tags", "limit": 10, "access_token": pt}):
+    d = p.get("message") or ""
+    n = fix(d)
+    if n == d:
+        continue
+    print(f"\nFBPOST {p['id']} {p.get('created_time','')[:10]} {p.get('permalink_url','')}")
+    print("  OLD:", d[:300].replace("\n", " / "))
+    print("  NEW:", n[:300].replace("\n", " / "))
+    if p.get("message_tags"):
+        fb_manual.append((p.get("permalink_url"), n)); print("  -> HAS PAGE TAGS: hand edit"); continue
+    if not DRY:
+        r = requests.post(f"{B}/{p['id']}", data={"message": n, "access_token": pt}, timeout=60)
+        print("  ->", r.status_code, r.text[:200])
+        back = requests.get(f"{B}/{p['id']}", params={"fields": "message", "access_token": pt}, timeout=60).json().get("message", "")
+        if back == n:
+            fb_done += 1; print("  READ BACK matches: True")
+        else:
+            fb_manual.append((p.get("permalink_url"), n))
+
 ig_done, ig_manual = 0, []
-if ig:
+if ig and os.environ.get("SKIP_IG") != "1":
     for m in pages(f"{B}/{ig}/media", {"fields": "id,caption,timestamp,permalink", "limit": 25, "access_token": pt}):
         c = m.get("caption") or ""
         n = fix(c)
