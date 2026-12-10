@@ -3567,3 +3567,16 @@
 [2026-12-09 23:57:31] Nothing due today. Exiting cleanly.
 [2026-12-10 00:22:58] TOPUP queue was dry for 2026-12-10 — recycled motiveaf_people-you-admire-just-didn-t-stop.jpg (first ran 2026-10-01, 70 days ago). 64 posts in the rotation.
 [2026-12-10 00:22:58] Nothing due today. Exiting cleanly.
+[2026-12-10 08:37:19] TOPUP MotiveAF already has a row for 2026-12-10 (status QUEUED). Standing down.
+[2026-12-10 08:37:22]   first comment for 2026-12-10: Stream Save Tonight anywhere - Spotify, Apple Music, Amazon and more: https://distrokid.com/hyperfollow/dwredm/save-tonight   (using the first_comment cell exactly as written)
+[2026-12-10 08:38:01]   Facebook post handed to Make.com (public route) for 2026-12-10: 1153504951077438
+[2026-12-10 08:38:01]   no location on this row
+[2026-12-10 08:38:43]   first comment confirmed on Instagram too.
+[2026-12-10 08:39:18]   auto Instagram STORY published for the 2026-12-10 reel.
+[2026-12-10 08:39:18] POSTED [DWR Music] 2026-12-10 both -> FB(make):1153504951077438, IG:17904902436608321, igcmt:18116510384192769, IGstory:18025217495956622
+[2026-12-10 08:39:19]   first comment for 2026-12-10: Shirts: https://motiveaf.printify.me   (using the first_comment cell exactly as written)
+[2026-12-10 08:39:24]   Facebook post handed to Make.com (public route) for 2026-12-10: 1179462511909328_122173121367352686
+[2026-12-10 08:39:25]   no location on this row
+[2026-12-10 08:39:37]   first comment confirmed on Instagram too.
+[2026-12-10 08:39:37] POSTED [MotiveAF] 2026-12-10 both -> FB(make):1179462511909328_122173121367352686, IG:18028134977713269, igcmt:18040660295891674
+[2026-12-10 08:39:37] Queue updated (2 row(s) changed, 377 rows saved).
