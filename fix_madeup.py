@@ -44,8 +44,10 @@ def fix(text):
 def pages(url, params):
     while url:
         r = requests.get(url, params=params, timeout=60).json()
+        if "error" in r and params and params.get("limit", 0) > 5:
+            params = dict(params, limit=5); continue
         if "error" in r:
-            print("ERROR", r["error"]); return
+            print("ERROR", url[:80], r["error"]); return
         for x in r.get("data", []):
             yield x
         url = (r.get("paging") or {}).get("next"); params = None
@@ -56,7 +58,14 @@ ig = (requests.get(f"{B}/{PAGE}", params={"fields": "instagram_business_account"
 print("DRY RUN" if DRY else "LIVE RUN", "| IG account", ig)
 
 fb_done = fb_fail = 0
-for v in pages(f"{B}/{PAGE}/video_reels", {"fields": "id,description,created_time,permalink_url", "limit": 25, "access_token": pt}):
+fb_manual = []
+seen = set()
+def fb_items():
+    for edge in ("video_reels", "videos"):
+        for v in pages(f"{B}/{PAGE}/{edge}", {"fields": "id,description,created_time,permalink_url", "limit": 25, "access_token": pt}):
+            if v["id"] not in seen:
+                seen.add(v["id"]); yield v
+for v in fb_items():
     d = v.get("description") or ""
     n = fix(d)
     if n == d:
@@ -64,20 +73,21 @@ for v in pages(f"{B}/{PAGE}/video_reels", {"fields": "id,description,created_tim
     print(f"\nFB {v['id']} {v.get('created_time','')[:10]} {v.get('permalink_url','')}")
     print("  OLD:", d[:300].replace("\n", " / "))
     print("  NEW:", n[:300].replace("\n", " / "))
+    tail = d.rsplit("#", 1)[-1]
+    if "\n" in tail.strip():  # hand-added page tags sit on a last line; an API write would flatten them
+        fb_manual.append((v.get("permalink_url"), n)); print("  -> HAS PAGE TAGS: hand edit in Business Suite"); continue
     if not DRY:
         r = requests.post(f"{B}/{v['id']}", data={"description": n, "access_token": pt}, timeout=60)
-        ok = r.ok and "error" not in r.text
         print("  ->", r.status_code, r.text[:200])
-        if ok:
-            back = requests.get(f"{B}/{v['id']}", params={"fields": "description", "access_token": pt}, timeout=60).json().get("description", "")
-            print("  READ BACK matches:", back == n)
-            fb_done += back == n
+        back = requests.get(f"{B}/{v['id']}", params={"fields": "description", "access_token": pt}, timeout=60).json().get("description", "")
+        if back == n:
+            fb_done += 1; print("  READ BACK matches: True")
         else:
-            fb_fail += 1
+            fb_fail += 1; fb_manual.append((v.get("permalink_url"), n))
 
 ig_done, ig_manual = 0, []
 if ig:
-    for m in pages(f"{B}/{ig}/media", {"fields": "id,caption,timestamp,permalink", "limit": 100, "access_token": pt}):
+    for m in pages(f"{B}/{ig}/media", {"fields": "id,caption,timestamp,permalink", "limit": 25, "access_token": pt}):
         c = m.get("caption") or ""
         n = fix(c)
         if n == c:
@@ -94,6 +104,8 @@ if ig:
             else:
                 ig_manual.append((m.get("permalink"), n))
 
-print(f"\nSUMMARY: FB fixed+verified {fb_done}, FB failed {fb_fail}, IG fixed+verified {ig_done}, IG needing hand edit {len(ig_manual)}")
+print(f"\nSUMMARY: FB fixed+verified {fb_done}, FB needing hand edit {len(fb_manual)}, IG fixed+verified {ig_done}, IG needing hand edit {len(ig_manual)}")
+for p, n in fb_manual:
+    print("FB-MANUAL", p, "||", n)
 for p, n in ig_manual:
     print("IG-MANUAL", p, "||", n)
