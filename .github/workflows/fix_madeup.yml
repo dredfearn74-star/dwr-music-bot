@@ -1,0 +1,18 @@
+name: Fix made-up caption lines
+on:
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "1 = preview only, 0 = apply"
+        default: "1"
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install requests
+      - name: Run
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          DRY: ${{ github.event.inputs.dry }}
+        run: python3 fix_madeup.py
