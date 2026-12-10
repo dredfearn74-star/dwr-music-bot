@@ -1,27 +1,5 @@
-LIVE RUN | IG account 17841401335957202
-
-FB 1204295898936008 2026-12-08 /reel/1204295898936008/
-  OLD: More Get On Up and Get Down from the open mic at Locals Bar & Stage in Des Moines. Thanks to everybody who got loud for it. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic /  / Locals Bar & Stage
-  NEW: More Get On Up and Get Down from the open mic at Locals Bar & Stage in Des Moines. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic /  / Locals Bar & Stage
-  -> HAS PAGE TAGS: hand edit in Business Suite
+DRY RUN | IG account 17841401335957202
 ERROR https://graph.facebook.com/v25.0/113416904992248/video_reels?fields=id%2Cdescrip {'code': 1, 'message': "Please reduce the amount of data you're asking for, then retry your request"}
 ERROR https://graph.facebook.com/v25.0/113416904992248/videos?fields=id%2Cdescription% {'code': 1, 'message': "Please reduce the amount of data you're asking for, then retry your request"}
 
-FBPOST 113416904992248_1136007782738795 2026-12-08 https://www.facebook.com/reel/1204295898936008/
-  OLD: More Get On Up and Get Down from the open mic at Locals Bar & Stage in Des Moines. Thanks to everybody who got loud for it. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic /  / Locals Bar & Stage
-  NEW: More Get On Up and Get Down from the open mic at Locals Bar & Stage in Des Moines. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic /  / Locals Bar & Stage
-  -> HAS PAGE TAGS: hand edit
-
-FBPOST 113416904992248_1091909430481964 2026-10-27 https://www.facebook.com/1034975656175342/posts/1091909430481964
-  OLD: Friday night, I'm playing Bevy's Tavern in West Des Moines. 🎸 5 to 8 PM, Oct 30. One guy, one guitar, bluesy funky folk rock with a touch of reggae. Originals I mean and a few covers nobody expects. Come kick off the weekend with me. Event link in the comments 👇
-  NEW: Friday night, I'm playing Bevy's Tavern in West Des Moines. 🎸 5 to 8 PM, Oct 30. One guy, one guitar, bluesy funky folk rock with a touch of reggae. Originals and covers. Come kick off the weekend with me. Event link in the comments 👇
-  -> HAS PAGE TAGS: hand edit
-
-SUMMARY: FB fixed+verified 0, FB needing hand edit 3, IG fixed+verified 0, IG needing hand edit 0
-FB-MANUAL /reel/1204295898936008/ || More Get On Up and Get Down from the open mic at Locals Bar & Stage in Des Moines. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic
-
-Locals Bar & Stage
-FB-MANUAL https://www.facebook.com/reel/1204295898936008/ || More Get On Up and Get Down from the open mic at Locals Bar & Stage in Des Moines. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic
-
-Locals Bar & Stage
-FB-MANUAL https://www.facebook.com/1034975656175342/posts/1091909430481964 || Friday night, I'm playing Bevy's Tavern in West Des Moines. 🎸 5 to 8 PM, Oct 30. One guy, one guitar, bluesy funky folk rock with a touch of reggae. Originals and covers. Come kick off the weekend with me. Event link in the comments 👇
+SUMMARY: FB fixed+verified 0, FB needing hand edit 0, IG fixed+verified 0, IG needing hand edit 0
