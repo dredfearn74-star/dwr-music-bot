@@ -1,4 +1,4 @@
-DRY RUN | IG account 17841401335957202
+LIVE RUN | IG account 17841401335957202
 
 FB 1204295898936008 2026-12-08 /reel/1204295898936008/
   OLD: More Get On Up and Get Down from the open mic at Locals Bar & Stage in Des Moines. Thanks to everybody who got loud for it. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic /  / Locals Bar & Stage
@@ -8,130 +8,202 @@ FB 1204295898936008 2026-12-08 /reel/1204295898936008/
 FB 1433652718505313 2026-12-04 /reel/1433652718505313/
   OLD: Mary Jane's Last Dance (Tom Petty cover) at Prairie Rose Needleworks in downtown Ames. Thanks to Amanda and everybody who came out and sat in for this one. Full song on YouTube - link in the comments. #MaryJanesLastDance #TomPetty #LiveMusic #Ames #Iowa #AcousticCover
   NEW: Mary Jane's Last Dance (Tom Petty cover) at Prairie Rose Needleworks in downtown Ames. Thanks to Amanda for having me. Full song on YouTube - link in the comments. #MaryJanesLastDance #TomPetty #LiveMusic #Ames #Iowa #AcousticCover
+  -> 200 {"success":true}
+  READ BACK matches: True
 
 FB 1820676095718175 2026-12-02 /reel/1820676095718175/
   OLD: Once In A Lifetime - one of mine, live this summer. I wrote this one a few years back and it still hits. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #Iowa #Songwriter #OnceInALifetime
   NEW: Once In A Lifetime - one of mine, live this summer. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #Iowa #Songwriter #OnceInALifetime
+  -> 200 {"success":true}
+  READ BACK matches: True
 
 FB 1888395479255102 2026-11-29 /reel/1888395479255102/
   OLD: More Wagon Wheel with Abby from the Pleasant Hill Farmers Market. She carried this one. More on the YouTube channel - link in the comments. #WagonWheel #DariusRucker #LiveMusic #PleasantHill #Iowa #FarmersMarket #FatherDaughter
   NEW: More Wagon Wheel with Abby from the Pleasant Hill Farmers Market. More on the YouTube channel - link in the comments. #WagonWheel #DariusRucker #LiveMusic #PleasantHill #Iowa #FarmersMarket #FatherDaughter
+  -> 200 {"success":true}
+  READ BACK matches: True
 
 FB 1181638777639211 2026-11-19 /reel/1181638777639211/
   OLD: More Me and Julio (Paul Simon cover) from the Pleasant Hill Farmers Market. One guy, one guitar, a market full of people. More on the YouTube channel - link in the comments. #LiveMusic #PleasantHill #Iowa #FarmersMarket #PaulSimon
   NEW: More Me and Julio (Paul Simon cover) from the Pleasant Hill Farmers Market. One guy, one guitar. More on the YouTube channel - link in the comments. #LiveMusic #PleasantHill #Iowa #FarmersMarket #PaulSimon
+  -> 200 {"success":true}
+  READ BACK matches: True
 
 FB 2396810684184575 2026-11-18 /reel/2396810684184575/
   OLD: Last piece of Get On Up and Get Down, live at Locals Bar & Stage in Des Moines. Thanks to everybody at the open mic who got loud for it. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic
   NEW: Last piece of Get On Up and Get Down, live at Locals Bar & Stage in Des Moines. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic
+  -> 200 {"success":true}
+  READ BACK matches: True
 
 FB 1803423634297951 2026-11-17 /reel/1803423634297951/
   OLD: More Freaker, live in Newton this summer. One guitar, one room, and a whole lot of fun. Full song on YouTube - link in the comments. #LiveMusic #Newton #Iowa
   NEW: More Freaker, live in Newton this summer. One guitar. Full song on YouTube - link in the comments. #LiveMusic #Newton #Iowa
+  -> 200 {"success":true}
+  READ BACK matches: True
 
 FB 1015743220776078 2026-11-14 /reel/1015743220776078/
   OLD: More Get On Up and Get Down from the open mic at Locals Bar & Stage in Des Moines. I wrote this one to move a room. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic
   NEW: More Get On Up and Get Down from the open mic at Locals Bar & Stage in Des Moines. I wrote this one. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic
+  -> 200 {"success":true}
+  READ BACK matches: True
 
 FB 4185683728391046 2026-11-11 /reel/4185683728391046/
   OLD: Last piece of We Already Won from the Pleasant Hill Farmers Market. Thanks to everybody who stopped walking and listened. More on the YouTube channel - link in the comments. #OriginalMusic #LiveMusic #PleasantHill #Iowa #FarmersMarket
   NEW: Last piece of We Already Won from the Pleasant Hill Farmers Market. More on the YouTube channel - link in the comments. #OriginalMusic #LiveMusic #PleasantHill #Iowa #FarmersMarket
+  -> 200 {"success":true}
+  READ BACK matches: True
 
 FB 1459003579537836 2026-11-10 /reel/1459003579537836/
   OLD: Get On Up and Get Down - one of mine, live at the Wednesday open mic at Locals Bar & Stage in Des Moines. That room showed up. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic
   NEW: Get On Up and Get Down - one of mine, live at the Wednesday open mic at Locals Bar & Stage in Des Moines. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic
+  -> 200 {"success":true}
+  READ BACK matches: True
 
 FB 2145047079721058 2026-10-23 /reel/2145047079721058/
   OLD: Soul Man straight into Going Home - the transition I had the most fun with all morning at the Pleasant Hill Farmers Market. More on the YouTube channel - link in the comments. #LiveMusic #PleasantHill #Iowa #FarmersMarket
   NEW: Soul Man straight into Going Home at the Pleasant Hill Farmers Market. More on the YouTube channel - link in the comments. #LiveMusic #PleasantHill #Iowa #FarmersMarket
+  -> 200 {"success":true}
+  READ BACK matches: True
 
 FB 1387556203551870 2026-10-15 /reel/1387556203551870/
   OLD: We Already Won - one of mine, live at the Pleasant Hill Farmers Market. Playing originals for people buying tomatoes is its own kind of fun. More on the YouTube channel - link in the comments. #OriginalMusic #LiveMusic #PleasantHill #Iowa #FarmersMarket
   NEW: We Already Won - one of mine, live at the Pleasant Hill Farmers Market. More on the YouTube channel - link in the comments. #OriginalMusic #LiveMusic #PleasantHill #Iowa #FarmersMarket
+  -> 200 {"success":true}
+  READ BACK matches: True
 
 FB 1587386135969227 2026-10-12 /reel/1587386135969227/
   OLD: Going Home - an original, live at the Pleasant Hill Farmers Market. Wrote this one a while back and it still gets me. More on the YouTube channel - link in the comments. #OriginalMusic #LiveMusic #PleasantHill #Iowa #FarmersMarket
   NEW: Going Home - an original, live at the Pleasant Hill Farmers Market. More on the YouTube channel - link in the comments. #OriginalMusic #LiveMusic #PleasantHill #Iowa #FarmersMarket
+  -> 200 {"success":true}
+  READ BACK matches: True
 
 FB 1712047343238457 2026-09-30 /reel/1712047343238457/
   OLD: Live Like a Warrior, live at Oktoberfest at Exile Brewing Co. in Des Moines. Big room, good people, cold beer. Full song on YouTube - link in the comments. #LiveMusic #DesMoines #Iowa #Oktoberfest #ExileBrewing
   NEW: Live Like a Warrior, live at Oktoberfest at Exile Brewing Co. in Des Moines. Full song on YouTube - link in the comments. #LiveMusic #DesMoines #Iowa #Oktoberfest #ExileBrewing
+  -> 200 {"success":true}
+  READ BACK matches: True
 
 FB 1050632170859895 2026-09-26 /reel/1050632170859895/
   OLD: More Freaker, live in Newton this summer. One guitar, one room, and a whole lot of fun. Full song on YouTube - link in the comments. #LiveMusic #Newton #Iowa
   NEW: More Freaker, live in Newton this summer. One guitar. Full song on YouTube - link in the comments. #LiveMusic #Newton #Iowa
+  -> 200 {"success":true}
+  READ BACK matches: True
 ERROR https://graph.facebook.com/v25.0/113416904992248/video_reels?fields=id%2Cdescrip {'code': 1, 'message': "Please reduce the amount of data you're asking for, then retry your request"}
 ERROR https://graph.facebook.com/v25.0/113416904992248/videos?fields=id%2Cdescription% {'code': 1, 'message': "Please reduce the amount of data you're asking for, then retry your request"}
 
 IG 18064395995584578 2026-12-09 https://www.instagram.com/reel/DgtWkUuq1QP/
   OLD: Once In A Lifetime - one of mine, live this summer. Another piece of this one, because it keeps getting asked for. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #Iowa #Songwriter #OnceInALifetime
   NEW: Once In A Lifetime - one of mine, live this summer. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #Iowa #Songwriter #OnceInALifetime
+  -> 400 {"error":{"message":"(#3) Unknown method","code":3,"type":"OAuthException","fbtrace_id":"A0UGco-CEg5c_Zw-kHCqT0e"}}
 
 IG 18376863049244915 2026-12-08 https://www.instagram.com/reel/Dgq3ST5xu9B/
   OLD: More Get On Up and Get Down from the open mic at Locals Bar & Stage in Des Moines. Thanks to everybody who got loud for it. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic /  / @localsdsm
   NEW: More Get On Up and Get Down from the open mic at Locals Bar & Stage in Des Moines. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic /  / @localsdsm
+  -> 400 {"error":{"message":"(#3) Unknown method","code":3,"type":"OAuthException","fbtrace_id":"AenRJP_O50nwxHfQ9NZBG9T"}}
 
 IG 17971097766212297 2026-12-04 https://www.instagram.com/reel/Dggg71KheZf/
   OLD: Mary Jane's Last Dance (Tom Petty cover) at Prairie Rose Needleworks in downtown Ames. Thanks to Amanda and everybody who came out and sat in for this one. Full song on YouTube - link in the comments. #MaryJanesLastDance #TomPetty #LiveMusic #Ames #Iowa #AcousticCover /  / @prairieroseneedleworks
   NEW: Mary Jane's Last Dance (Tom Petty cover) at Prairie Rose Needleworks in downtown Ames. Thanks to Amanda for having me. Full song on YouTube - link in the comments. #MaryJanesLastDance #TomPetty #LiveMusic #Ames #Iowa #AcousticCover /  / @prairieroseneedleworks
+  -> 400 {"error":{"message":"(#3) Unknown method","code":3,"type":"OAuthException","fbtrace_id":"AavG0f2tes8H3wWyTy-KB2o"}}
 
 IG 18084819521361875 2026-12-02 https://www.instagram.com/reel/DgbadqAqbdT/
   OLD: Once In A Lifetime - one of mine, live this summer. I wrote this one a few years back and it still hits. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #Iowa #Songwriter #OnceInALifetime
   NEW: Once In A Lifetime - one of mine, live this summer. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #Iowa #Songwriter #OnceInALifetime
+  -> 400 {"error":{"message":"(#3) Unknown method","code":3,"type":"OAuthException","fbtrace_id":"AeXV9APXfIDUI9elTV-aTrL"}}
 
 IG 18137920913508594 2026-11-29 https://www.instagram.com/reel/DgTsEIzCNsS/
   OLD: More Wagon Wheel with Abby from the Pleasant Hill Farmers Market. She carried this one. More on the YouTube channel - link in the comments. #WagonWheel #DariusRucker #LiveMusic #PleasantHill #Iowa #FarmersMarket #FatherDaughter
   NEW: More Wagon Wheel with Abby from the Pleasant Hill Farmers Market. More on the YouTube channel - link in the comments. #WagonWheel #DariusRucker #LiveMusic #PleasantHill #Iowa #FarmersMarket #FatherDaughter
+  -> 400 {"error":{"message":"(#3) Unknown method","code":3,"type":"OAuthException","fbtrace_id":"AqcmO98eWz2-xfyZg9WDqjw"}}
 
 IG 18135041536776279 2026-11-19 https://www.instagram.com/reel/Df58DrMnATB/
   OLD: More Me and Julio (Paul Simon cover) from the Pleasant Hill Farmers Market. One guy, one guitar, a market full of people. More on the YouTube channel - link in the comments. #LiveMusic #PleasantHill #Iowa #FarmersMarket #PaulSimon
   NEW: More Me and Julio (Paul Simon cover) from the Pleasant Hill Farmers Market. One guy, one guitar. More on the YouTube channel - link in the comments. #LiveMusic #PleasantHill #Iowa #FarmersMarket #PaulSimon
+  -> 400 {"error":{"message":"(#3) Unknown method","code":3,"type":"OAuthException","fbtrace_id":"AagqB5K-X0zBnz5JvoUyGTj"}}
 
 IG 18030157598877428 2026-11-18 https://www.instagram.com/reel/Df3XO8EpUqB/
   OLD: Last piece of Get On Up and Get Down, live at Locals Bar & Stage in Des Moines. Thanks to everybody at the open mic who got loud for it. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic /  / @localsdsm
   NEW: Last piece of Get On Up and Get Down, live at Locals Bar & Stage in Des Moines. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic /  / @localsdsm
+  -> 400 {"error":{"message":"(#3) Unknown method","code":3,"type":"OAuthException","fbtrace_id":"AffGjNmYlD9v5rxlnMltXrp"}}
 
 IG 17899402395683029 2026-11-14 https://www.instagram.com/reel/DftEV7PlSpN/
   OLD: More Get On Up and Get Down from the open mic at Locals Bar & Stage in Des Moines. I wrote this one to move a room. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic /  / @localsdsm
   NEW: More Get On Up and Get Down from the open mic at Locals Bar & Stage in Des Moines. I wrote this one. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic /  / @localsdsm
+  -> 400 {"error":{"message":"(#3) Unknown method","code":3,"type":"OAuthException","fbtrace_id":"AnjJoHtOrTue5JkxTc8jbZE"}}
 
 IG 18434851645149135 2026-11-11 https://www.instagram.com/reel/DflV38dAeCm/
   OLD: Last piece of We Already Won from the Pleasant Hill Farmers Market. Thanks to everybody who stopped walking and listened. More on the YouTube channel - link in the comments. #OriginalMusic #LiveMusic #PleasantHill #Iowa #FarmersMarket
   NEW: Last piece of We Already Won from the Pleasant Hill Farmers Market. More on the YouTube channel - link in the comments. #OriginalMusic #LiveMusic #PleasantHill #Iowa #FarmersMarket
+  -> 400 {"error":{"message":"(#3) Unknown method","code":3,"type":"OAuthException","fbtrace_id":"ALae-iQgej0RoHEADRIzYuQ"}}
 
 IG 18120436582993467 2026-11-10 https://www.instagram.com/reel/DfixKIHHOqe/
   OLD: Get On Up and Get Down - one of mine, live at the Wednesday open mic at Locals Bar & Stage in Des Moines. That room showed up. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic /  / @localsdsm
   NEW: Get On Up and Get Down - one of mine, live at the Wednesday open mic at Locals Bar & Stage in Des Moines. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic /  / @localsdsm
+  -> 400 {"error":{"message":"(#3) Unknown method","code":3,"type":"OAuthException","fbtrace_id":"AmRj7v--SCddDXHZQgJrL74"}}
 
 IG 18097384697541840 2026-10-27 https://www.instagram.com/p/De-mxWvl_2Q/
   OLD: Friday night, I'm playing Bevy's Tavern in West Des Moines. 🎸 5 to 8 PM, Oct 30. One guy, one guitar, bluesy funky folk rock with a touch of reggae. Originals I mean and a few covers nobody expects. Come kick off the weekend with me. Event link in the comments 👇
   NEW: Friday night, I'm playing Bevy's Tavern in West Des Moines. 🎸 5 to 8 PM, Oct 30. One guy, one guitar, bluesy funky folk rock with a touch of reggae. Originals and covers. Come kick off the weekend with me. Event link in the comments 👇
+  -> 400 {"error":{"message":"(#3) Unknown method","code":3,"type":"OAuthException","fbtrace_id":"AjBmXiiVBOCW2nBnFZGr0j4"}}
 
 IG 17929193661180012 2026-10-23 https://www.instagram.com/reel/De0TvlclZOa/
   OLD: Soul Man straight into Going Home - the transition I had the most fun with all morning at the Pleasant Hill Farmers Market. More on the YouTube channel - link in the comments. #LiveMusic #PleasantHill #Iowa #FarmersMarket
   NEW: Soul Man straight into Going Home at the Pleasant Hill Farmers Market. More on the YouTube channel - link in the comments. #LiveMusic #PleasantHill #Iowa #FarmersMarket
+  -> 400 {"error":{"message":"(#3) Unknown method","code":3,"type":"OAuthException","fbtrace_id":"A0Yt7cu2QdL4IvQ3JS88kZu"}}
 
 IG 18127602103850998 2026-10-15 https://www.instagram.com/reel/DeftXArj_AF/
   OLD: We Already Won - one of mine, live at the Pleasant Hill Farmers Market. Playing originals for people buying tomatoes is its own kind of fun. More on the YouTube channel - link in the comments. #OriginalMusic #LiveMusic #PleasantHill #Iowa #FarmersMarket
   NEW: We Already Won - one of mine, live at the Pleasant Hill Farmers Market. More on the YouTube channel - link in the comments. #OriginalMusic #LiveMusic #PleasantHill #Iowa #FarmersMarket
+  -> 400 {"error":{"message":"(#3) Unknown method","code":3,"type":"OAuthException","fbtrace_id":"A3zqcRWZXCHPEq9sW8d6XsE"}}
 
 IG 17879128236555084 2026-10-12 https://www.instagram.com/reel/DeX-75DEqQc/
   OLD: Going Home - an original, live at the Pleasant Hill Farmers Market. Wrote this one a while back and it still gets me. More on the YouTube channel - link in the comments. #OriginalMusic #LiveMusic #PleasantHill #Iowa #FarmersMarket
   NEW: Going Home - an original, live at the Pleasant Hill Farmers Market. More on the YouTube channel - link in the comments. #OriginalMusic #LiveMusic #PleasantHill #Iowa #FarmersMarket
+  -> 400 {"error":{"message":"(#3) Unknown method","code":3,"type":"OAuthException","fbtrace_id":"AQxKXksvMZoeel5ngbyTxyG"}}
 
 IG 17893860537610737 2026-10-06 https://www.instagram.com/reel/DeJJ2WrmxnP/
   OLD: The transition out of Freaker - the part I had the most fun with. Full song on YouTube - link in the comments. #LiveMusic #Newton #Iowa
   NEW: The transition out of Freaker. Full song on YouTube - link in the comments. #LiveMusic #Newton #Iowa
+  -> 400 {"error":{"message":"(#3) Unknown method","code":3,"type":"OAuthException","fbtrace_id":"ALcGRs0RKellldVr_Cza8zy"}}
 
 IG 18187852051407339 2026-09-28 https://www.instagram.com/reel/Dd1w_BtDqvG/
   OLD: Live Like a Warrior, live at Oktoberfest at Exile Brewing in Des Moines. Big room, good people, cold beer. Full song on YouTube - link in the comments. #LiveMusic #DesMoines #Iowa #Oktoberfest #ExileBrewing
   NEW: Live Like a Warrior, live at Oktoberfest at Exile Brewing in Des Moines. Full song on YouTube - link in the comments. #LiveMusic #DesMoines #Iowa #Oktoberfest #ExileBrewing
+  -> 400 {"error":{"message":"(#3) Unknown method","code":3,"type":"OAuthException","fbtrace_id":"An40TvVxUD29d_Uhx8XD_tX"}}
 
 IG 18090250193270153 2026-09-26 https://www.instagram.com/reel/Ddwo6pFjy_K/
   OLD: More Freaker, live in Newton this summer. One guitar, one room, and a whole lot of fun. Full song on YouTube - link in the comments. #LiveMusic #Newton #Iowa
   NEW: More Freaker, live in Newton this summer. One guitar. Full song on YouTube - link in the comments. #LiveMusic #Newton #Iowa
+  -> 400 {"error":{"message":"(#3) Unknown method","code":3,"type":"OAuthException","fbtrace_id":"AJpqhJKTe_8d2rRvYlLPGCt"}}
 
-SUMMARY: FB fixed+verified 0, FB needing hand edit 1, IG fixed+verified 0, IG needing hand edit 0
+SUMMARY: FB fixed+verified 14, FB needing hand edit 1, IG fixed+verified 0, IG needing hand edit 17
 FB-MANUAL /reel/1204295898936008/ || More Get On Up and Get Down from the open mic at Locals Bar & Stage in Des Moines. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic
 
 Locals Bar & Stage
+IG-MANUAL https://www.instagram.com/reel/DgtWkUuq1QP/ || Once In A Lifetime - one of mine, live this summer. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #Iowa #Songwriter #OnceInALifetime
+IG-MANUAL https://www.instagram.com/reel/Dgq3ST5xu9B/ || More Get On Up and Get Down from the open mic at Locals Bar & Stage in Des Moines. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic
+
+@localsdsm
+IG-MANUAL https://www.instagram.com/reel/Dggg71KheZf/ || Mary Jane's Last Dance (Tom Petty cover) at Prairie Rose Needleworks in downtown Ames. Thanks to Amanda for having me. Full song on YouTube - link in the comments. #MaryJanesLastDance #TomPetty #LiveMusic #Ames #Iowa #AcousticCover
+
+@prairieroseneedleworks
+IG-MANUAL https://www.instagram.com/reel/DgbadqAqbdT/ || Once In A Lifetime - one of mine, live this summer. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #Iowa #Songwriter #OnceInALifetime
+IG-MANUAL https://www.instagram.com/reel/DgTsEIzCNsS/ || More Wagon Wheel with Abby from the Pleasant Hill Farmers Market. More on the YouTube channel - link in the comments. #WagonWheel #DariusRucker #LiveMusic #PleasantHill #Iowa #FarmersMarket #FatherDaughter
+IG-MANUAL https://www.instagram.com/reel/Df58DrMnATB/ || More Me and Julio (Paul Simon cover) from the Pleasant Hill Farmers Market. One guy, one guitar. More on the YouTube channel - link in the comments. #LiveMusic #PleasantHill #Iowa #FarmersMarket #PaulSimon
+IG-MANUAL https://www.instagram.com/reel/Df3XO8EpUqB/ || Last piece of Get On Up and Get Down, live at Locals Bar & Stage in Des Moines. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic
+
+@localsdsm
+IG-MANUAL https://www.instagram.com/reel/DftEV7PlSpN/ || More Get On Up and Get Down from the open mic at Locals Bar & Stage in Des Moines. I wrote this one. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic
+
+@localsdsm
+IG-MANUAL https://www.instagram.com/reel/DflV38dAeCm/ || Last piece of We Already Won from the Pleasant Hill Farmers Market. More on the YouTube channel - link in the comments. #OriginalMusic #LiveMusic #PleasantHill #Iowa #FarmersMarket
+IG-MANUAL https://www.instagram.com/reel/DfixKIHHOqe/ || Get On Up and Get Down - one of mine, live at the Wednesday open mic at Locals Bar & Stage in Des Moines. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic
+
+@localsdsm
+IG-MANUAL https://www.instagram.com/p/De-mxWvl_2Q/ || Friday night, I'm playing Bevy's Tavern in West Des Moines. 🎸 5 to 8 PM, Oct 30. One guy, one guitar, bluesy funky folk rock with a touch of reggae. Originals and covers. Come kick off the weekend with me. Event link in the comments 👇
+IG-MANUAL https://www.instagram.com/reel/De0TvlclZOa/ || Soul Man straight into Going Home at the Pleasant Hill Farmers Market. More on the YouTube channel - link in the comments. #LiveMusic #PleasantHill #Iowa #FarmersMarket
+IG-MANUAL https://www.instagram.com/reel/DeftXArj_AF/ || We Already Won - one of mine, live at the Pleasant Hill Farmers Market. More on the YouTube channel - link in the comments. #OriginalMusic #LiveMusic #PleasantHill #Iowa #FarmersMarket
+IG-MANUAL https://www.instagram.com/reel/DeX-75DEqQc/ || Going Home - an original, live at the Pleasant Hill Farmers Market. More on the YouTube channel - link in the comments. #OriginalMusic #LiveMusic #PleasantHill #Iowa #FarmersMarket
+IG-MANUAL https://www.instagram.com/reel/DeJJ2WrmxnP/ || The transition out of Freaker. Full song on YouTube - link in the comments. #LiveMusic #Newton #Iowa
+IG-MANUAL https://www.instagram.com/reel/Dd1w_BtDqvG/ || Live Like a Warrior, live at Oktoberfest at Exile Brewing in Des Moines. Full song on YouTube - link in the comments. #LiveMusic #DesMoines #Iowa #Oktoberfest #ExileBrewing
+IG-MANUAL https://www.instagram.com/reel/Ddwo6pFjy_K/ || More Freaker, live in Newton this summer. One guitar. Full song on YouTube - link in the comments. #LiveMusic #Newton #Iowa
