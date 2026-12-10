@@ -3,6 +3,7 @@ DRY RUN | IG account 17841401335957202
 FB 1204295898936008 2026-12-08 /reel/1204295898936008/
   OLD: More Get On Up and Get Down from the open mic at Locals Bar & Stage in Des Moines. Thanks to everybody who got loud for it. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic /  / Locals Bar & Stage
   NEW: More Get On Up and Get Down from the open mic at Locals Bar & Stage in Des Moines. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic /  / Locals Bar & Stage
+  -> HAS PAGE TAGS: hand edit in Business Suite
 
 FB 1433652718505313 2026-12-04 /reel/1433652718505313/
   OLD: Mary Jane's Last Dance (Tom Petty cover) at Prairie Rose Needleworks in downtown Ames. Thanks to Amanda and everybody who came out and sat in for this one. Full song on YouTube - link in the comments. #MaryJanesLastDance #TomPetty #LiveMusic #Ames #Iowa #AcousticCover
@@ -59,7 +60,8 @@ FB 1712047343238457 2026-09-30 /reel/1712047343238457/
 FB 1050632170859895 2026-09-26 /reel/1050632170859895/
   OLD: More Freaker, live in Newton this summer. One guitar, one room, and a whole lot of fun. Full song on YouTube - link in the comments. #LiveMusic #Newton #Iowa
   NEW: More Freaker, live in Newton this summer. One guitar. Full song on YouTube - link in the comments. #LiveMusic #Newton #Iowa
-ERROR {'code': 1, 'message': "Please reduce the amount of data you're asking for, then retry your request"}
+ERROR https://graph.facebook.com/v25.0/113416904992248/video_reels?fields=id%2Cdescrip {'code': 1, 'message': "Please reduce the amount of data you're asking for, then retry your request"}
+ERROR https://graph.facebook.com/v25.0/113416904992248/videos?fields=id%2Cdescription% {'code': 1, 'message': "Please reduce the amount of data you're asking for, then retry your request"}
 
 IG 18064395995584578 2026-12-09 https://www.instagram.com/reel/DgtWkUuq1QP/
   OLD: Once In A Lifetime - one of mine, live this summer. Another piece of this one, because it keeps getting asked for. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #Iowa #Songwriter #OnceInALifetime
@@ -129,4 +131,7 @@ IG 18090250193270153 2026-09-26 https://www.instagram.com/reel/Ddwo6pFjy_K/
   OLD: More Freaker, live in Newton this summer. One guitar, one room, and a whole lot of fun. Full song on YouTube - link in the comments. #LiveMusic #Newton #Iowa
   NEW: More Freaker, live in Newton this summer. One guitar. Full song on YouTube - link in the comments. #LiveMusic #Newton #Iowa
 
-SUMMARY: FB fixed+verified 0, FB failed 0, IG fixed+verified 0, IG needing hand edit 0
+SUMMARY: FB fixed+verified 0, FB needing hand edit 1, IG fixed+verified 0, IG needing hand edit 0
+FB-MANUAL /reel/1204295898936008/ || More Get On Up and Get Down from the open mic at Locals Bar & Stage in Des Moines. Full song on YouTube - link in the comments. #OriginalMusic #LiveMusic #DesMoines #Iowa #OpenMic
+
+Locals Bar & Stage
