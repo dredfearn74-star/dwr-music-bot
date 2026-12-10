@@ -1,10 +1,12 @@
 name: Fix made-up caption lines
+# Trigger: push RUN_FIXMADEUP.txt containing "dry" (preview) or "apply". Report is committed to fix_madeup_report.txt
 on:
   workflow_dispatch:
-    inputs:
-      dry:
-        description: "1 = preview only, 0 = apply"
-        default: "1"
+  push:
+    paths:
+      - 'RUN_FIXMADEUP.txt'
+permissions:
+  contents: write
 jobs:
   fix:
     runs-on: ubuntu-latest
@@ -14,5 +16,12 @@ jobs:
       - name: Run
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
-          DRY: ${{ github.event.inputs.dry }}
-        run: python3 fix_madeup.py
+        run: |
+          if grep -qi apply RUN_FIXMADEUP.txt; then export DRY=0; else export DRY=1; fi
+          python3 fix_madeup.py 2>&1 | tee fix_madeup_report.txt
+      - name: Commit report
+        run: |
+          git config user.name "dwr-bot"; git config user.email "bot@users.noreply.github.com"
+          git add fix_madeup_report.txt
+          git commit -m "fix_madeup report [skip ci]" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
