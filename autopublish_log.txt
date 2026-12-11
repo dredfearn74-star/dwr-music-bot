@@ -3603,3 +3603,5 @@
 [2026-12-11 01:10:52] TOPUP queue was dry for 2026-12-11 — recycled motiveaf_don-t-need-perfect-need-willing.jpg (first ran 2026-10-02, 70 days ago). 64 posts in the rotation.
 [2026-12-11 01:19:57] TOPUP MotiveAF already has a row for 2026-12-11 (status QUEUED). Standing down.
 [2026-12-11 01:19:57] Nothing due today. Exiting cleanly.
+[2026-12-11 01:38:23] TOPUP MotiveAF already has a row for 2026-12-11 (status QUEUED). Standing down.
+[2026-12-11 01:38:23] Nothing due today. Exiting cleanly.
