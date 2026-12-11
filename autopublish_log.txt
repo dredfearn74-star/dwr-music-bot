@@ -3600,3 +3600,4 @@
 [2026-12-10 19:51:55] Queue updated (1 row(s) changed, 377 rows saved).
 [2026-12-10 20:48:57] TOPUP MotiveAF already has a row for 2026-12-10 (status POSTED). Standing down.
 [2026-12-10 20:48:57] Nothing due today. Exiting cleanly.
+[2026-12-11 01:10:52] TOPUP queue was dry for 2026-12-11 — recycled motiveaf_don-t-need-perfect-need-willing.jpg (first ran 2026-10-02, 70 days ago). 64 posts in the rotation.
