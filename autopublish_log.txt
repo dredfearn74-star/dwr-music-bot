@@ -3590,3 +3590,11 @@
 [2026-12-10 10:02:53] Nothing due today. Exiting cleanly.
 [2026-12-10 10:50:50] TOPUP MotiveAF already has a row for 2026-12-10 (status POSTED). Standing down.
 [2026-12-10 10:50:50] Nothing due today. Exiting cleanly.
+[2026-12-10 19:48:47] TOPUP MotiveAF already has a row for 2026-12-10 (status POSTED). Standing down.
+[2026-12-10 19:48:50]   first comment for 2026-12-10: https://youtu.be/SW1pacgjny8   (using the first_comment cell exactly as written)
+[2026-12-10 19:49:53]   Facebook post handed to Make.com (public route) for 2026-12-10: 1631952918172075
+[2026-12-10 19:49:53]   no location on this row
+[2026-12-10 19:50:31]   first comment confirmed on Instagram too.
+[2026-12-10 19:51:55]   auto Instagram STORY published for the 2026-12-10 reel.
+[2026-12-10 19:51:55] POSTED [DWR Music] 2026-12-10 both -> FB(make):1631952918172075, IG:18096504341682256, igcmt:18119771645328660, IGstory:18654002977056613
+[2026-12-10 19:51:55] Queue updated (1 row(s) changed, 377 rows saved).
