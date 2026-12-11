@@ -3598,3 +3598,5 @@
 [2026-12-10 19:51:55]   auto Instagram STORY published for the 2026-12-10 reel.
 [2026-12-10 19:51:55] POSTED [DWR Music] 2026-12-10 both -> FB(make):1631952918172075, IG:18096504341682256, igcmt:18119771645328660, IGstory:18654002977056613
 [2026-12-10 19:51:55] Queue updated (1 row(s) changed, 377 rows saved).
+[2026-12-10 20:48:57] TOPUP MotiveAF already has a row for 2026-12-10 (status POSTED). Standing down.
+[2026-12-10 20:48:57] Nothing due today. Exiting cleanly.
