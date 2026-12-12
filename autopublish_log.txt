@@ -3668,3 +3668,12 @@
 [2026-12-12 09:39:34] Nothing due today. Exiting cleanly.
 [2026-12-12 09:48:46] TOPUP MotiveAF already has a row for 2026-12-12 (status POSTED). Standing down.
 [2026-12-12 09:48:46] Nothing due today. Exiting cleanly.
+[2026-12-12 10:09:00] TOPUP MotiveAF already has a row for 2026-12-12 (status POSTED). Standing down.
+[2026-12-12 10:09:02]   first comment for 2026-12-12: https://payhip.com/midbarmoon   (using the brand's default_comment_link from brands.csv)
+[2026-12-12 10:09:07]   Facebook post handed to Make.com (public route) for 2026-12-12: 1173427532510546_122175367317341551
+[2026-12-12 10:09:07] POSTED [Midbar Moon] 2026-12-12 facebook -> FB(make):1173427532510546_122175367317341551
+[2026-12-12 10:09:07]   first comment for 2026-12-12: https://payhip.com/midbarmoon   (using the brand's default_comment_link from brands.csv)
+[2026-12-12 10:09:08]   no location on this row
+[2026-12-12 10:09:29]   first comment confirmed on Instagram too.
+[2026-12-12 10:09:29] POSTED [Midbar Moon] 2026-12-12 instagram -> IG:17983162178924423, igcmt:18158247241543596
+[2026-12-12 10:09:29] Queue updated (2 row(s) changed, 381 rows saved).
