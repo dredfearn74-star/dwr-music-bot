@@ -3644,3 +3644,5 @@
 [2026-12-11 19:51:34]    Facebook removes API Page-mentions until the app passes App Review.
 [2026-12-11 19:51:34]    Open each link and tag by hand (about 20 seconds each):
 [2026-12-11 19:51:34]    - 2026-12-11  More Mary Jane's Last Dance from downtown Ame...  https://www.facebook.com/reel/1707615974427275  tag: 61555699196814, 100063588653245
+[2026-12-11 20:48:50] TOPUP MotiveAF already has a row for 2026-12-11 (status POSTED). Standing down.
+[2026-12-11 20:48:50] Nothing due today. Exiting cleanly.
