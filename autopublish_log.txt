@@ -3677,3 +3677,5 @@
 [2026-12-12 10:09:29]   first comment confirmed on Instagram too.
 [2026-12-12 10:09:29] POSTED [Midbar Moon] 2026-12-12 instagram -> IG:17983162178924423, igcmt:18158247241543596
 [2026-12-12 10:09:29] Queue updated (2 row(s) changed, 381 rows saved).
+[2026-12-12 10:48:48] TOPUP MotiveAF already has a row for 2026-12-12 (status POSTED). Standing down.
+[2026-12-12 10:48:48] Nothing due today. Exiting cleanly.
