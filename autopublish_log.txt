@@ -3694,3 +3694,5 @@
 [2026-12-12 23:44:46] Nothing due today. Exiting cleanly.
 [2026-12-12 23:59:31] TOPUP MotiveAF already has a row for 2026-12-12 (status POSTED). Standing down.
 [2026-12-12 23:59:31] Nothing due today. Exiting cleanly.
+[2026-12-13 00:05:37] TOPUP queue was dry for 2026-12-13 — recycled motiveaf_show-up-for-you-like-you-would-for-them.jpg (first ran 2026-10-04, 70 days ago). 64 posts in the rotation.
+[2026-12-13 00:05:37] Nothing due today. Exiting cleanly.
