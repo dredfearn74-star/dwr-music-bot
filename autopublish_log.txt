@@ -3715,3 +3715,5 @@
 [2026-12-13 08:34:37]   first comment confirmed on Instagram too.
 [2026-12-13 08:34:37] POSTED [MotiveAF] 2026-12-13 both -> FB(make):1179462511909328_122174033391352686, IG:18123810784950280, igcmt:18046194791640215
 [2026-12-13 08:34:37] Queue updated (2 row(s) changed, 382 rows saved).
+[2026-12-13 09:03:58] TOPUP MotiveAF already has a row for 2026-12-13 (status POSTED). Standing down.
+[2026-12-13 09:03:58] Nothing due today. Exiting cleanly.
