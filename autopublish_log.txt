@@ -3698,3 +3698,5 @@
 [2026-12-13 00:05:37] Nothing due today. Exiting cleanly.
 [2026-12-13 00:34:10] TOPUP MotiveAF already has a row for 2026-12-13 (status QUEUED). Standing down.
 [2026-12-13 00:34:10] Nothing due today. Exiting cleanly.
+[2026-12-13 07:36:05] TOPUP MotiveAF already has a row for 2026-12-13 (status QUEUED). Standing down.
+[2026-12-13 07:36:05] Nothing due today. Exiting cleanly.
