@@ -3689,3 +3689,4 @@
 [2026-12-12 19:50:48] Queue updated (1 row(s) changed, 381 rows saved).
 [2026-12-12 20:49:22] TOPUP MotiveAF already has a row for 2026-12-12 (status POSTED). Standing down.
 [2026-12-12 20:49:22] Nothing due today. Exiting cleanly.
+[2026-12-12 23:40:23] TOPUP MotiveAF already has a row for 2026-12-12 (status POSTED). Standing down.
