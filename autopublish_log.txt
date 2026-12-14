@@ -3746,3 +3746,10 @@
 [2026-12-13 23:54:39] Nothing due today. Exiting cleanly.
 [2026-12-14 00:39:27] TOPUP queue was dry for 2026-12-14 — recycled motiveaf_one-decision-changes-everything.jpg (first ran 2026-10-05, 70 days ago). 64 posts in the rotation.
 [2026-12-14 00:39:27] Nothing due today. Exiting cleanly.
+[2026-12-14 08:27:50] TOPUP MotiveAF already has a row for 2026-12-14 (status QUEUED). Standing down.
+[2026-12-14 08:27:52]   first comment for 2026-12-14: Shirts: https://motiveaf.printify.me   (using the first_comment cell exactly as written)
+[2026-12-14 08:27:57]   Facebook post handed to Make.com (public route) for 2026-12-14: 1179462511909328_122174247387352686
+[2026-12-14 08:27:57]   no location on this row
+[2026-12-14 08:28:09]   first comment confirmed on Instagram too.
+[2026-12-14 08:28:09] POSTED [MotiveAF] 2026-12-14 both -> FB(make):1179462511909328_122174247387352686, IG:18104461385432818, igcmt:18142165381659236
+[2026-12-14 08:28:09] Queue updated (1 row(s) changed, 383 rows saved).
