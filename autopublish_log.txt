@@ -3721,3 +3721,17 @@
 [2026-12-13 09:49:32] Nothing due today. Exiting cleanly.
 [2026-12-13 10:48:44] TOPUP MotiveAF already has a row for 2026-12-13 (status POSTED). Standing down.
 [2026-12-13 10:48:44] Nothing due today. Exiting cleanly.
+[2026-12-13 19:48:38] TOPUP MotiveAF already has a row for 2026-12-13 (status POSTED). Standing down.
+[2026-12-13 19:48:41]   first comment for 2026-12-13: https://youtu.be/-GIJpohhkE4   (using the first_comment cell exactly as written)
+[2026-12-13 19:49:34]   Facebook post handed to Make.com (public route) for 2026-12-13: 1148929767752327
+[2026-12-13 19:49:35]   Facebook page tags don't survive the Make route — add them by hand: https://www.facebook.com/reel/1148929767752327
+[2026-12-13 19:49:35]   no location on this row
+[2026-12-13 19:50:18]   first comment confirmed on Instagram too.
+[2026-12-13 19:51:54]   auto Instagram STORY published for the 2026-12-13 reel.
+[2026-12-13 19:51:54] POSTED [DWR Music] 2026-12-13 both -> FB(make):1148929767752327, IG:18036492779681390, igcmt:18110754986139795, IGstory:18049933523833469
+[2026-12-13 19:51:54] Queue updated (1 row(s) changed, 382 rows saved).
+[2026-12-13 19:51:54] 
+[2026-12-13 19:51:54] @ MENTIONS: 1 post(s) went out with the tags stripped by Facebook.
+[2026-12-13 19:51:54]    Facebook removes API Page-mentions until the app passes App Review.
+[2026-12-13 19:51:54]    Open each link and tag by hand (about 20 seconds each):
+[2026-12-13 19:51:54]    - 2026-12-13  More Everything Is Beautiful from the songwri...  https://www.facebook.com/reel/1148929767752327  tag: 100063105555934, 61576707766244, 100090279583998
