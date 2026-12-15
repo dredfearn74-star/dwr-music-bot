@@ -3773,3 +3773,4 @@
 [2026-12-14 19:51:21] Queue updated (1 row(s) changed, 383 rows saved).
 [2026-12-14 20:48:46] TOPUP MotiveAF already has a row for 2026-12-14 (status POSTED). Standing down.
 [2026-12-14 20:48:47] Nothing due today. Exiting cleanly.
+[2026-12-15 05:31:14] TOPUP queue was dry for 2026-12-15 — recycled motiveaf_upgrade-already-installed-you-haven-t-rebooted-yet.jpg (first ran 2026-10-06, 70 days ago). 64 posts in the rotation.
