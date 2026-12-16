@@ -3819,3 +3819,4 @@
 [2026-12-15 19:51:05]    - 2026-12-15  Tomorrow night I'm in Ames - Live At London a...  https://www.facebook.com/reel/2250084292531972  tag: 61555699196814, 100063588653245
 [2026-12-15 20:48:53] TOPUP MotiveAF already has a row for 2026-12-15 (status POSTED). Standing down.
 [2026-12-15 20:48:53] Nothing due today. Exiting cleanly.
+[2026-12-16 01:01:27] TOPUP queue was dry for 2026-12-16 — recycled motiveaf_what-you-build-in-private-becomes-public.jpg (first ran 2026-10-07, 70 days ago). 64 posts in the rotation.
