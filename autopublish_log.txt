@@ -3802,3 +3802,18 @@
 [2026-12-15 14:24:26] Nothing due today. Exiting cleanly.
 [2026-12-15 14:56:24] TOPUP MotiveAF already has a row for 2026-12-15 (status POSTED). Standing down.
 [2026-12-15 14:56:24] Nothing due today. Exiting cleanly.
+[2026-12-15 19:48:55] TOPUP MotiveAF already has a row for 2026-12-15 (status POSTED). Standing down.
+[2026-12-15 19:48:59]   first comment for 2026-12-15: Live At London - Wed Dec 16, 7-9 PM, London Underground, 212 Main St, Ames. Event: https://www.facebook.com/events/1447741603559236   (using the first_comment cell exactly as written)
+[2026-12-15 19:49:40]   Facebook post handed to Make.com (public route) for 2026-12-15: 2250084292531972
+[2026-12-15 19:49:42]   Facebook page tags don't survive the Make route — add them by hand: https://www.facebook.com/reel/2250084292531972
+[2026-12-15 19:49:42]   Instagram user tags: [{"username": "prairieroseneedleworks"}]
+[2026-12-15 19:49:42]   no location on this row
+[2026-12-15 19:50:24]   first comment confirmed on Instagram too.
+[2026-12-15 19:51:05]   auto Instagram STORY published for the 2026-12-15 reel.
+[2026-12-15 19:51:05] POSTED [DWR Music] 2026-12-15 both -> FB(make):2250084292531972, IG:18108741929020494, igcmt:18461165584126814, IGstory:18359659720248269
+[2026-12-15 19:51:05] Queue updated (1 row(s) changed, 384 rows saved).
+[2026-12-15 19:51:05] 
+[2026-12-15 19:51:05] @ MENTIONS: 1 post(s) went out with the tags stripped by Facebook.
+[2026-12-15 19:51:05]    Facebook removes API Page-mentions until the app passes App Review.
+[2026-12-15 19:51:05]    Open each link and tag by hand (about 20 seconds each):
+[2026-12-15 19:51:05]    - 2026-12-15  Tomorrow night I'm in Ames - Live At London a...  https://www.facebook.com/reel/2250084292531972  tag: 61555699196814, 100063588653245
