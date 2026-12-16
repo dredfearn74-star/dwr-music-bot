@@ -3817,3 +3817,5 @@
 [2026-12-15 19:51:05]    Facebook removes API Page-mentions until the app passes App Review.
 [2026-12-15 19:51:05]    Open each link and tag by hand (about 20 seconds each):
 [2026-12-15 19:51:05]    - 2026-12-15  Tomorrow night I'm in Ames - Live At London a...  https://www.facebook.com/reel/2250084292531972  tag: 61555699196814, 100063588653245
+[2026-12-15 20:48:53] TOPUP MotiveAF already has a row for 2026-12-15 (status POSTED). Standing down.
+[2026-12-15 20:48:53] Nothing due today. Exiting cleanly.
