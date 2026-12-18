@@ -3926,3 +3926,13 @@
 [2026-12-18 00:41:25] Nothing due today. Exiting cleanly.
 [2026-12-18 01:17:00] TOPUP MotiveAF already has a row for 2026-12-18 (status QUEUED). Standing down.
 [2026-12-18 01:17:00] Nothing due today. Exiting cleanly.
+[2026-12-18 09:48:58] TOPUP MotiveAF already has a row for 2026-12-18 (status QUEUED). Standing down.
+[2026-12-18 09:49:00]   first comment for 2026-12-18: Free estimate: https://insulateiowallc.com/?src=facebook#estimate   (using the first_comment cell exactly as written)
+[2026-12-18 09:49:03]   Facebook post handed to Make.com (public route) for 2026-12-18: 1230451456819767_122146797129383638
+[2026-12-18 09:49:03] POSTED [Insulate Iowa] 2026-12-18 facebook -> FB(make):1230451456819767_122146797129383638
+[2026-12-18 09:49:05]   first comment for 2026-12-18: Shirts: https://motiveaf.printify.me   (using the first_comment cell exactly as written)
+[2026-12-18 09:49:10]   Facebook post handed to Make.com (public route) for 2026-12-18: 1179462511909328_122175180387352686
+[2026-12-18 09:49:10]   no location on this row
+[2026-12-18 09:49:22]   first comment confirmed on Instagram too.
+[2026-12-18 09:49:22] POSTED [MotiveAF] 2026-12-18 both -> FB(make):1179462511909328_122175180387352686, IG:17948011698390536, igcmt:18115309967352255
+[2026-12-18 09:49:22] Queue updated (2 row(s) changed, 387 rows saved).
