@@ -1,6 +1,6 @@
 # The Cork 50131 - New Year's Eve promo (booked 18 Dec 2026)
 Gig: Thu Dec 31, 9 PM to midnight, The Cork 50131, 6205 Merle Hay Rd Ste 130, Johnston. Contact Cycrena Eischeid.
-Venue: FB facebook.com/thecork50131 (numeric page id NOT found yet - add to fb_tag_names.csv when known) - IG @thecork50131 (put in ig_mentions).
+Venue: FB facebook.com/thecork50131 page id 100084492782075 (in fb_tag_names.csv; add to fb_page_tags on every Cork row) - IG @thecork50131 (put in ig_mentions).
 
 Loaded:
 - 12/19 Copperhead reel: save-the-date line + show details in first comment.
