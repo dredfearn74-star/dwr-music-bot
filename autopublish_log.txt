@@ -3996,3 +3996,5 @@
 [2026-12-19 19:51:29]    Facebook removes API Page-mentions until the app passes App Review.
 [2026-12-19 19:51:29]    Open each link and tag by hand (about 20 seconds each):
 [2026-12-19 19:51:29]    - 2026-12-19  One more Everything Is Beautiful from Copperh...  https://www.facebook.com/reel/1558262249462774  tag: 100063105555934, 61576707766244, 100090279583998, 100084492782075
+[2026-12-19 20:49:25] TOPUP MotiveAF already has a row for 2026-12-19 (status POSTED). Standing down.
+[2026-12-19 20:49:25] Nothing due today. Exiting cleanly.
