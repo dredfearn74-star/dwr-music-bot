@@ -4004,3 +4004,5 @@
 [2026-12-19 23:45:41] Nothing due today. Exiting cleanly.
 [2026-12-20 00:28:08] TOPUP queue was dry for 2026-12-20 — recycled motiveaf_goal-close-enough-to-smell-push.jpg (first ran 2026-10-11, 70 days ago). 64 posts in the rotation.
 [2026-12-20 00:28:08] Nothing due today. Exiting cleanly.
+[2026-12-20 01:09:10] TOPUP MotiveAF already has a row for 2026-12-20 (status QUEUED). Standing down.
+[2026-12-20 01:09:10] Nothing due today. Exiting cleanly.
