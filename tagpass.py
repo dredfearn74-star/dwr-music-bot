@@ -90,6 +90,7 @@ def todo():
             "edit_url": (f"https://business.facebook.com/latest/edit_composer/?asset_id={a}&business_id={b}"
                          f"&ir_qe_exposed=1&entry_point=biz_web_published_posts&profile_id={p}&video_id={vid}") if vid else None,
             "tags": [{"page_id": t, "type": nm.get(t, {}).get("type_after_at"), "pick": nm.get(t, {}).get("pick_exactly")} for t in tags],
+            "mark_cmd": f'python tagpass.py mark {r["date"]} {r["brand"]} --starts "{r["caption"][:20]}"',
             "problem": None if vid and all(t in nm for t in tags) else ("no reel id in log" if not vid else "unknown page id - add it to fb_tag_names.csv"),
         })
     return out
@@ -97,6 +98,12 @@ def todo():
 def setflag(date, brand, val, starts=""):
     """starts = the start of the caption, to pick ONE row when two posted that day."""
     rs = rows(); hit = 0
+    if not starts:
+        twins = [r for r in rs if r["date"] == date and r["brand"] == brand
+                 and (r.get("status") or "").upper() == "POSTED" and (r.get("fb_page_tags") or "").strip()]
+        if len(twins) > 1:
+            cmds = "\n".join(f'  python tagpass.py mark {date} {brand} --starts "{r["caption"][:20]}"' for r in twins)
+            sys.exit(f"{len(twins)} posts went out for {brand} on {date}. Mark each one you tagged on its own:\n{cmds}")
     for r in rs:
         if starts and not r.get("caption", "").startswith(starts): continue
         if r["date"] == date and r["brand"] == brand and (r.get("status") or "").upper() == "POSTED":
