@@ -42,11 +42,36 @@ def names():
         return {r["page_id"].strip(): r for r in csv.DictReader(fh)}
 
 def reel_ids():
+    """(brand, date) -> LIST of Facebook ids in the order they posted.
+    2026-12-20 FIX: this used to keep only the last id per brand+date, so on a
+    day with two DWR posts the tag pass edited one reel twice and never tagged
+    the other. Rows posted after this fix carry fb_post_id and skip the log."""
     out = {}
     log = (HERE / "autopublish_log.txt").read_text(encoding="utf-8", errors="replace")
     for m in re.finditer(r"POSTED \[([^\]]+)\] (\d{4}-\d\d-\d\d) \S+ -> FB(?:\(make\))?:([\d_]+)", log):
-        out[(m.group(1), m.group(2))] = m.group(3).split("_")[-1]
+        vid = m.group(3).split("_")[-1]
+        lst = out.setdefault((m.group(1), m.group(2)), [])
+        if vid not in lst:
+            lst.append(vid)
     return out
+
+def caption_reel(r):
+    """Match a row to its reel through the log's hand-tag lines, which carry the
+    first 45 characters of the caption."""
+    log = (HERE / "autopublish_log.txt").read_text(encoding="utf-8", errors="replace")
+    head = re.escape(r["caption"][:45])
+    m = None
+    for m in re.finditer(r["date"] + r"\s+" + head + r"\.\.\.\s+https://www\.facebook\.com/(?:reel/|\d+/posts/)(\d+)", log):
+        pass
+    return m.group(1) if m else None
+
+def row_reel(r, ids):
+    if (r.get("fb_post_id") or "").strip():
+        return r["fb_post_id"].strip()
+    same_day = ids.get((r["brand"], r["date"]), [])
+    if len(same_day) == 1:
+        return same_day[0]
+    return caption_reel(r)   # two posts that day: never guess
 
 def todo():
     nm, ids, out = names(), reel_ids(), []
@@ -56,7 +81,7 @@ def todo():
         if r["date"] < START or r["brand"] not in PAGE_ASSETS: continue
         tags = [t.strip() for t in re.split(r"[,;]", r.get("fb_page_tags") or "") if t.strip()]
         if not tags: continue
-        vid = ids.get((r["brand"], r["date"]))
+        vid = row_reel(r, ids)
         a, b, p = PAGE_ASSETS[r["brand"]]
         out.append({
             "date": r["date"], "brand": r["brand"], "caption_start": r["caption"][:60],
@@ -69,9 +94,11 @@ def todo():
         })
     return out
 
-def setflag(date, brand, val):
+def setflag(date, brand, val, starts=""):
+    """starts = the start of the caption, to pick ONE row when two posted that day."""
     rs = rows(); hit = 0
     for r in rs:
+        if starts and not r.get("caption", "").startswith(starts): continue
         if r["date"] == date and r["brand"] == brand and (r.get("status") or "").upper() == "POSTED":
             r["fb_tagged"] = val; hit += 1
     if not hit: sys.exit(f"no POSTED row for {brand} {date}")
@@ -81,5 +108,8 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     today = datetime.date.today().isoformat()
     if not a or a[0] == "list": print(json.dumps(todo(), indent=1))
-    elif a[0] == "mark": setflag(a[1], " ".join(a[2:]) or "DWR Music", f"DONE {today}")
+    elif a[0] == "mark":   # mark DATE BRAND [--starts "caption start"]
+        st = ""
+        if "--starts" in a: i = a.index("--starts"); st = a[i+1]; a = a[:i]
+        setflag(a[1], " ".join(a[2:]) or "DWR Music", f"DONE {today}", st)
     elif a[0] == "skip": setflag(a[1], a[2], "SKIP " + " ".join(a[3:]))

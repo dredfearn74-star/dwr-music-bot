@@ -337,6 +337,41 @@ def _split_tokens(s):
     return [p.strip() for p in re.split(r"[,\|\n]+", str(s)) if p.strip()]
 
 
+def venue_ig_handles(fb_page_tags):
+    """2026-12-20 FIX (David: a London Underground reel promoting The Cork went out
+    with neither venue tagged on Instagram). The queue row tagged London
+    Underground on Facebook but nobody typed its Instagram handle into
+    ig_mentions, so Instagram never heard about it. Now every Facebook page tag
+    brings its Instagram handle with it, from the ig_handle column of
+    fb_tag_names.csv. Returns (handles, page_ids_with_no_handle_on_file)."""
+    ids = _split_tokens(fb_page_tags or "")
+    if not ids:
+        return [], []
+    try:
+        with open(pathlib.Path(__file__).parent / "fb_tag_names.csv", encoding="utf-8") as fh:
+            book = {r["page_id"].strip(): r for r in csv.DictReader(fh)}
+    except Exception:
+        return [], ids
+    handles, missing = [], []
+    for i in ids:
+        h = (book.get(i, {}).get("ig_handle") or "").strip().lstrip("@")
+        if h:
+            handles.append("@" + h)
+        else:
+            missing.append(i)
+    return handles, missing
+
+
+def merge_mentions(*cells):
+    out, seen = [], set()
+    for c in cells:
+        for t in (_split_tokens(c) if isinstance(c, str) else c):
+            h = "@" + t.strip().lstrip("@")
+            if h != "@" and h.lower() not in seen:
+                seen.add(h.lower()); out.append(h)
+    return ", ".join(out)
+
+
 def build_fb_caption(cap, fb_page_tags):
     """Append clickable Facebook PAGE-mentions to a caption.
 
@@ -1719,7 +1754,7 @@ def main():
         log("Queue empty. Nothing to do.")
         return
     fieldnames = list(rows[0].keys())
-    for extra_col in ("first_comment", "ig_location_id", "format", "posted_to", "attempts", "ig_collaborators"):
+    for extra_col in ("first_comment", "ig_location_id", "format", "posted_to", "attempts", "ig_collaborators", "fb_post_id"):
         if extra_col not in fieldnames:
             fieldnames.insert(len(fieldnames) - 1, extra_col)   # keep `status` last
             for r_ in rows:
@@ -1855,7 +1890,13 @@ def main():
             if line:
                 cap = add_link_line(cap, line)
         fb_cap = build_fb_caption(cap, row.get("fb_page_tags", ""))   # clickable Page-mentions
-        ig_cap = build_ig_caption(cap, row.get("ig_mentions", ""))    # auto-linking @handles
+        venue_h, venue_missing = venue_ig_handles(row.get("fb_page_tags", ""))
+        ig_mentions_all = merge_mentions(row.get("ig_mentions", ""), venue_h)
+        if venue_missing:
+            log(f"  WARNING {due}: no Instagram handle on file for Facebook page(s) "
+                f"{', '.join(venue_missing)} - add it to the ig_handle column of fb_tag_names.csv "
+                "or that venue will not be tagged on Instagram.")
+        ig_cap = build_ig_caption(cap, ig_mentions_all)    # auto-linking @handles
 
         # LAST LINE OF DEFENCE. caption_gate() checked the row as written; this
         # checks the text genuinely about to hit Meta, after the link line, the
@@ -1945,6 +1986,11 @@ def main():
                     mark_done(row, "FB")        # recorded IMMEDIATELY, so a later IG failure can never double-post this
                 wanted = _split_tokens(row.get("fb_page_tags", "")) if not is_story else []
                 tag_post_id = fb_id if not via_make else make_post_id
+                if tag_post_id:
+                    # 2026-12-20: the tag pass used to look reels up by brand+date,
+                    # so on a day with two DWR posts it edited one reel twice and
+                    # never tagged the other. Store the id on the row itself.
+                    row["fb_post_id"] = str(tag_post_id).split("_")[-1]
                 if wanted and tag_post_id:
                     stuck = verify_fb_tags(ver, tag_post_id, fb_tok, wanted)
                     if stuck is False:
@@ -1993,7 +2039,7 @@ def main():
                 elif igid:
                     ig_media_id = ig_post(ver, igid, post_tok, ig_cap, media,
                                           row.get("ig_location_id", ""),
-                                          row.get("ig_mentions", ""),
+                                          ig_mentions_all,
                                           row.get("ig_collaborators", ""))
                     res.append("IG:" + str(ig_media_id))
                     mark_done(row, "IG")
