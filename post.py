@@ -1895,7 +1895,7 @@ def main():
         if venue_missing:
             log(f"  WARNING {due}: no Instagram handle on file for Facebook page(s) "
                 f"{', '.join(venue_missing)} - add it to the ig_handle column of fb_tag_names.csv "
-                "or that venue will not be tagged on Instagram.")
+                "or that venue will not be tagged on Instagram. Follow it from @dwr_music, the DWR Music page and David's personal profile first.")
         ig_cap = build_ig_caption(cap, ig_mentions_all)    # auto-linking @handles
 
         # LAST LINE OF DEFENCE. caption_gate() checked the row as written; this
