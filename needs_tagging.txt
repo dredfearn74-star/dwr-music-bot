@@ -1,4 +1,0 @@
-Posts that went out but had their @ mentions stripped by Facebook.
-Open each and add the tags by hand. This file is rewritten every run.
-
-2026-12-20  Sunny Rain - one of mine, live at London Unde...  https://www.facebook.com/reel/1033343365895362  tag: 100063588653245, 100084492782075
