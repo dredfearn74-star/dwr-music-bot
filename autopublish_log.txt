@@ -4095,3 +4095,5 @@
 [2026-12-21 19:53:22]    Facebook removes API Page-mentions until the app passes App Review.
 [2026-12-21 19:53:22]    Open each link and tag by hand (about 20 seconds each):
 [2026-12-21 19:53:22]    - 2026-12-21  More Sunny Rain, an original I wrote, live at...  https://www.facebook.com/reel/2199750657290298  tag: 100063588653245, 100084492782075
+[2026-12-21 20:50:13] TOPUP MotiveAF already has a row for 2026-12-21 (status POSTED). Standing down.
+[2026-12-21 20:50:13] Nothing due today. Exiting cleanly.
