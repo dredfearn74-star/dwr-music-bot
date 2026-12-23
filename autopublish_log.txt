@@ -4180,3 +4180,5 @@
 [2026-12-23 14:17:09] FIRST COMMENTS: 1 post(s) went out without a confirmed comment.
 [2026-12-23 14:17:09]    The post is live and fine — only the link in the comments is missing.
 [2026-12-23 14:17:09]    - 2026-12-23  IG  (unconfirmed) Stream Save Tonight anywhere - Spotify, Apple Music, Amazon and more: https://distrokid.com/hyperfollow/dwredm/save-tonight | New Year's Eve - Thu Dec 31, 9 PM to midnight, The Cork 50131, 6205 Merle Hay Rd Ste 130, Johnston | Event: https://www.facebook.com/events/2404377823707509
+[2026-12-23 14:42:53] TOPUP MotiveAF already has a row for 2026-12-23 (status POSTED). Standing down.
+[2026-12-23 14:42:53] Nothing due today. Exiting cleanly.
