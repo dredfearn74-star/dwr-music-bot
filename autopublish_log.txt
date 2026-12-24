@@ -4192,3 +4192,5 @@
 [2026-12-23 20:50:05] Nothing due today. Exiting cleanly.
 [2026-12-24 00:23:18] TOPUP queue was dry for 2026-12-24 — recycled MotiveAF_007_Chaos-Energy-Unhinged-Productivity.jpg (first ran 2026-10-15, 70 days ago). 64 posts in the rotation.
 [2026-12-24 00:23:18] Nothing due today. Exiting cleanly.
+[2026-12-24 00:49:29] TOPUP MotiveAF already has a row for 2026-12-24 (status QUEUED). Standing down.
+[2026-12-24 00:49:29] Nothing due today. Exiting cleanly.
