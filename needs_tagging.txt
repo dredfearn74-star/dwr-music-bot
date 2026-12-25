@@ -1,0 +1,4 @@
+Posts that went out but had their @ mentions stripped by Facebook.
+Open each and add the tags by hand. This file is rewritten every run.
+
+2026-12-24  A little Sunny Rain for Christmas Eve - an or...  https://www.facebook.com/reel/1161259963488818  tag: 100063588653245, 100084492782075
