@@ -4233,3 +4233,5 @@
 [2026-12-24 19:53:17]    - 2026-12-24  A little Sunny Rain for Christmas Eve - an or...  https://www.facebook.com/reel/1161259963488818  tag: 100063588653245, 100084492782075
 [2026-12-24 20:50:20] TOPUP MotiveAF already has a row for 2026-12-24 (status POSTED). Standing down.
 [2026-12-24 20:50:20] Nothing due today. Exiting cleanly.
+[2026-12-25 00:23:29] TOPUP queue was dry for 2026-12-25 — recycled MotiveAF_147_Showed-Up-Step-One-Done-Step-Two.jpg (first ran 2026-10-16, 70 days ago). 64 posts in the rotation.
+[2026-12-25 00:23:30] Nothing due today. Exiting cleanly.
