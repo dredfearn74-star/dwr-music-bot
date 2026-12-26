@@ -4263,3 +4263,5 @@
 [2026-12-25 19:51:09] Nothing due today. Exiting cleanly.
 [2026-12-25 20:50:06] TOPUP MotiveAF already has a row for 2026-12-25 (status POSTED). Standing down.
 [2026-12-25 20:50:06] Nothing due today. Exiting cleanly.
+[2026-12-26 00:10:51] TOPUP queue was dry for 2026-12-26 — recycled MotiveAF_013_You-Re-The-Traffic-Controller-Green-Light.jpg (first ran 2026-10-17, 70 days ago). 64 posts in the rotation.
+[2026-12-26 00:10:51] Nothing due today. Exiting cleanly.
