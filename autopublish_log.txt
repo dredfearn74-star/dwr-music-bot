@@ -4304,3 +4304,5 @@
 [2026-12-26 19:50:43]    Facebook removes API Page-mentions until the app passes App Review.
 [2026-12-26 19:50:43]    Open each link and tag by hand (about 20 seconds each):
 [2026-12-26 19:50:43]    - 2026-12-26  New Year's Eve plans? I'm playing The Cork 50...  https://www.facebook.com/reel/2044301972917408  tag: 100064802553841, 100084492782075
+[2026-12-26 20:48:06] TOPUP MotiveAF already has a row for 2026-12-26 (status POSTED). Standing down.
+[2026-12-26 20:48:06] Nothing due today. Exiting cleanly.
