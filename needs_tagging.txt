@@ -1,0 +1,4 @@
+Posts that went out but had their @ mentions stripped by Facebook.
+Open each and add the tags by hand. This file is rewritten every run.
+
+2026-12-26  New Year's Eve plans? I'm playing The Cork 50...  https://www.facebook.com/reel/2044301972917408  tag: 100064802553841, 100084492782075
