@@ -4310,3 +4310,5 @@
 [2026-12-26 23:58:40] Nothing due today. Exiting cleanly.
 [2026-12-27 00:41:10] TOPUP queue was dry for 2026-12-27 — recycled MotiveAF_065_Competition-Woke-Up-Too-Who-Wants-It-More.jpg (first ran 2026-10-18, 70 days ago). 64 posts in the rotation.
 [2026-12-27 00:41:10] Nothing due today. Exiting cleanly.
+[2026-12-27 01:19:27] TOPUP MotiveAF already has a row for 2026-12-27 (status QUEUED). Standing down.
+[2026-12-27 01:19:27] Nothing due today. Exiting cleanly.
