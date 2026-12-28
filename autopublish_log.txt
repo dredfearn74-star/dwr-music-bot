@@ -4351,3 +4351,5 @@
 [2026-12-27 20:48:07] Nothing due today. Exiting cleanly.
 [2026-12-28 00:54:15] TOPUP queue was dry for 2026-12-28 — recycled MotiveAF_047_You-Outgrew-The-Motivational-Poster.jpg (first ran 2026-10-19, 70 days ago). 64 posts in the rotation.
 [2026-12-28 00:54:16] Nothing due today. Exiting cleanly.
+[2026-12-28 01:30:31] TOPUP MotiveAF already has a row for 2026-12-28 (status QUEUED). Standing down.
+[2026-12-28 01:30:31] Nothing due today. Exiting cleanly.
