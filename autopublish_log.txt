@@ -4332,3 +4332,18 @@
 [2026-12-27 14:00:04] Nothing due today. Exiting cleanly.
 [2026-12-27 14:52:33] TOPUP MotiveAF already has a row for 2026-12-27 (status POSTED). Standing down.
 [2026-12-27 14:52:33] Nothing due today. Exiting cleanly.
+[2026-12-27 19:48:42] TOPUP MotiveAF already has a row for 2026-12-27 (status POSTED). Standing down.
+[2026-12-27 19:48:47]   first comment for 2026-12-27: New Year's Eve - Thu Dec 31, 9 PM to midnight, The Cork 50131, 6205 Merle Hay Rd Ste 130, Johnston | Event: https://www.facebook.com/events/2404377823707509 | Full song: https://youtu.be/lrMuzgiCsbw   (using the first_comment cell exactly as written)
+[2026-12-27 19:49:38]   Facebook post handed to Make.com (public route) for 2026-12-27: 1367731495433545
+[2026-12-27 19:49:39]   Facebook page tags don't survive the Make route — add them by hand: https://www.facebook.com/reel/1367731495433545
+[2026-12-27 19:49:39]   Instagram user tags: [{"username": "thecork50131"}, {"username": "theundergroundames"}]
+[2026-12-27 19:49:39]   no location on this row
+[2026-12-27 19:50:15]   first comment confirmed on Instagram too.
+[2026-12-27 19:51:19]   auto Instagram STORY published for the 2026-12-27 reel.
+[2026-12-27 19:51:19] POSTED [DWR Music] 2026-12-27 both -> FB(make):1367731495433545, IG:18118171070337085, igcmt:17931409212440977, IGstory:18175087573413002
+[2026-12-27 19:51:19] Queue updated (1 row(s) changed, 406 rows saved).
+[2026-12-27 19:51:19] 
+[2026-12-27 19:51:19] @ MENTIONS: 1 post(s) went out with the tags stripped by Facebook.
+[2026-12-27 19:51:19]    Facebook removes API Page-mentions until the app passes App Review.
+[2026-12-27 19:51:19]    Open each link and tag by hand (about 20 seconds each):
+[2026-12-27 19:51:19]    - 2026-12-27  Four nights until New Year's Eve at The Cork ...  https://www.facebook.com/reel/1367731495433545  tag: 100063588653245, 100084492782075
