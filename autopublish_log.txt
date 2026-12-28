@@ -4357,3 +4357,11 @@
 [2026-12-28 02:14:55] Nothing due today. Exiting cleanly.
 [2026-12-28 02:52:59] TOPUP MotiveAF already has a row for 2026-12-28 (status QUEUED). Standing down.
 [2026-12-28 02:52:59] Nothing due today. Exiting cleanly.
+[2026-12-28 09:48:13] TOPUP MotiveAF already has a row for 2026-12-28 (status QUEUED). Standing down.
+[2026-12-28 09:48:15] WARN: could not read the media size for https://raw.githubusercontent.com/dredfearn74-star/dwr-music-bot/main/media/motiveaf-batch3/MotiveAF_047_You-Outgrew-The-Motivational-Poster.jpg — posting anyway (aspect gate skipped).
+[2026-12-28 09:48:15]   first comment for 2026-12-28: Shirts: https://motiveaf.printify.me   (using the first_comment cell exactly as written)
+[2026-12-28 09:48:20]   Facebook post handed to Make.com (public route) for 2026-12-28: 1179462511909328_122177647533352686
+[2026-12-28 09:48:21]   no location on this row
+[2026-12-28 09:48:37]   first comment confirmed on Instagram too.
+[2026-12-28 09:48:37] POSTED [MotiveAF] 2026-12-28 both -> FB(make):1179462511909328_122177647533352686, IG:18007314495043597, igcmt:17963031813288114
+[2026-12-28 09:48:37] Queue updated (1 row(s) changed, 407 rows saved).
