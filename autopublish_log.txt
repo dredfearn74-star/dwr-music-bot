@@ -4396,3 +4396,5 @@
 [2026-12-28 20:50:00] Nothing due today. Exiting cleanly.
 [2026-12-29 01:23:59] TOPUP queue was dry for 2026-12-29 — recycled MotiveAF_148_Effort-Is-In-Your-Control-Control-It.jpg (first ran 2026-10-20, 70 days ago). 64 posts in the rotation.
 [2026-12-29 01:23:59] Nothing due today. Exiting cleanly.
+[2026-12-29 01:51:18] TOPUP MotiveAF already has a row for 2026-12-29 (status QUEUED). Standing down.
+[2026-12-29 01:51:18] Nothing due today. Exiting cleanly.
