@@ -4376,3 +4376,19 @@
 [2026-12-28 18:20:05] Nothing due today. Exiting cleanly.
 [2026-12-28 18:45:45] TOPUP MotiveAF already has a row for 2026-12-28 (status POSTED). Standing down.
 [2026-12-28 18:45:45] Nothing due today. Exiting cleanly.
+[2026-12-28 19:50:40] TOPUP MotiveAF already has a row for 2026-12-28 (status POSTED). Standing down.
+[2026-12-28 19:50:44]   first comment for 2026-12-28: New Year's Eve - Thu Dec 31, 9 PM to midnight, The Cork 50131, 6205 Merle Hay Rd Ste 130, Johnston | Event: https://www.facebook.com/events/2404377823707509 | Full song: https://youtu.be/-GIJpohhkE4   (using the first_comment cell exactly as written)
+[2026-12-28 19:50:44]   WARNING 2026-12-28: no Instagram handle on file for Facebook page(s) 100063105555934, 61576707766244, 100090279583998 - add it to the ig_handle column of fb_tag_names.csv or that venue will not be tagged on Instagram. Follow it from @dwr_music, the DWR Music page and David's personal profile first.
+[2026-12-28 19:51:36]   Facebook post handed to Make.com (public route) for 2026-12-28: 2413399226165755
+[2026-12-28 19:51:37]   Facebook page tags don't survive the Make route — add them by hand: https://www.facebook.com/reel/2413399226165755
+[2026-12-28 19:51:37]   Instagram user tags: [{"username": "thecork50131"}]
+[2026-12-28 19:51:37]   no location on this row
+[2026-12-28 19:53:03]   first comment confirmed on Instagram too.
+[2026-12-28 19:53:57]   auto Instagram STORY published for the 2026-12-28 reel.
+[2026-12-28 19:53:57] POSTED [DWR Music] 2026-12-28 both -> FB(make):2413399226165755, IG:18142830667650909, igcmt:18159590380540026, IGstory:18052045478836845
+[2026-12-28 19:53:57] Queue updated (1 row(s) changed, 416 rows saved).
+[2026-12-28 19:53:57] 
+[2026-12-28 19:53:57] @ MENTIONS: 1 post(s) went out with the tags stripped by Facebook.
+[2026-12-28 19:53:57]    Facebook removes API Page-mentions until the app passes App Review.
+[2026-12-28 19:53:57]    Open each link and tag by hand (about 20 seconds each):
+[2026-12-28 19:53:57]    - 2026-12-28  This Thursday is New Year's Eve, and I'm at T...  https://www.facebook.com/reel/2413399226165755  tag: 100063105555934, 61576707766244, 100090279583998, 100084492782075

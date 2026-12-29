@@ -1,0 +1,4 @@
+Posts that went out but had their @ mentions stripped by Facebook.
+Open each and add the tags by hand. This file is rewritten every run.
+
+2026-12-28  This Thursday is New Year's Eve, and I'm at T...  https://www.facebook.com/reel/2413399226165755  tag: 100063105555934, 61576707766244, 100090279583998, 100084492782075
