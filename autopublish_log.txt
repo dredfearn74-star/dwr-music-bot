@@ -4445,3 +4445,10 @@
 [2026-12-30 02:00:49] Nothing due today. Exiting cleanly.
 [2026-12-30 02:43:53] TOPUP MotiveAF already has a row for 2026-12-30 (status QUEUED). Standing down.
 [2026-12-30 02:43:53] Nothing due today. Exiting cleanly.
+[2026-12-30 09:50:10] TOPUP MotiveAF already has a row for 2026-12-30 (status QUEUED). Standing down.
+[2026-12-30 09:50:12]   first comment for 2026-12-30: Shirts: https://motiveaf.printify.me   (using the first_comment cell exactly as written)
+[2026-12-30 09:50:17]   Facebook post handed to Make.com (public route) for 2026-12-30: 1179462511909328_122178135441352686
+[2026-12-30 09:50:18]   no location on this row
+[2026-12-30 09:50:37]   first comment confirmed on Instagram too.
+[2026-12-30 09:50:37] POSTED [MotiveAF] 2026-12-30 both -> FB(make):1179462511909328_122178135441352686, IG:17955261807366387, igcmt:18090869975529515
+[2026-12-30 09:50:37] Queue updated (1 row(s) changed, 418 rows saved).
