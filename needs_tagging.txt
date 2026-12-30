@@ -1,0 +1,4 @@
+Posts that went out but had their @ mentions stripped by Facebook.
+Open each and add the tags by hand. This file is rewritten every run.
+
+2026-12-29  Two nights until New Year's Eve at The Cork 5...  https://www.facebook.com/reel/1775846120717552  tag: 100064802553841, 100084492782075
