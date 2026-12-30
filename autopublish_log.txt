@@ -4437,3 +4437,5 @@
 [2026-12-29 19:54:19]    - 2026-12-29  Two nights until New Year's Eve at The Cork 5...  https://www.facebook.com/reel/1775846120717552  tag: 100064802553841, 100084492782075
 [2026-12-29 20:50:02] TOPUP MotiveAF already has a row for 2026-12-29 (status POSTED). Standing down.
 [2026-12-29 20:50:02] Nothing due today. Exiting cleanly.
+[2026-12-30 00:50:14] TOPUP queue was dry for 2026-12-30 — recycled MotiveAF_031_Excuses-And-Winning-Can-T-Coexist-Choose.jpg (first ran 2026-10-21, 70 days ago). 64 posts in the rotation.
+[2026-12-30 00:50:14] Nothing due today. Exiting cleanly.
