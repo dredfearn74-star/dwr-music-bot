@@ -4481,3 +4481,5 @@
 [2026-12-30 19:55:16]    - 2026-12-30  TOMORROW NIGHT: New Year's Eve at The Cork 50...  https://www.facebook.com/reel/1710498890827388  tag: 100063105555934, 61576707766244, 100090279583998, 100084492782075
 [2026-12-30 20:50:01] TOPUP MotiveAF already has a row for 2026-12-30 (status POSTED). Standing down.
 [2026-12-30 20:50:01] Nothing due today. Exiting cleanly.
+[2026-12-31 00:47:24] TOPUP queue was dry for 2026-12-31 — recycled MotiveAF_312_You-Re-The-Momentum-Move.jpg (first ran 2026-10-22, 70 days ago). 64 posts in the rotation.
+[2026-12-31 00:47:24] Nothing due today. Exiting cleanly.
