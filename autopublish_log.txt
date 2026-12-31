@@ -4463,3 +4463,19 @@
 [2026-12-30 15:42:10] Nothing due today. Exiting cleanly.
 [2026-12-30 16:21:19] TOPUP MotiveAF already has a row for 2026-12-30 (status POSTED). Standing down.
 [2026-12-30 16:21:19] Nothing due today. Exiting cleanly.
+[2026-12-30 19:51:39] TOPUP MotiveAF already has a row for 2026-12-30 (status POSTED). Standing down.
+[2026-12-30 19:51:43]   first comment for 2026-12-30: New Year's Eve - Thu Dec 31, 9 PM to midnight, The Cork 50131, 6205 Merle Hay Rd Ste 130, Johnston | Event: https://www.facebook.com/events/2404377823707509 | Full song: https://youtu.be/-GIJpohhkE4   (using the first_comment cell exactly as written)
+[2026-12-30 19:51:43]   WARNING 2026-12-30: no Instagram handle on file for Facebook page(s) 100063105555934, 61576707766244, 100090279583998 - add it to the ig_handle column of fb_tag_names.csv or that venue will not be tagged on Instagram. Follow it from @dwr_music, the DWR Music page and David's personal profile first.
+[2026-12-30 19:52:57]   Facebook post handed to Make.com (public route) for 2026-12-30: 1710498890827388
+[2026-12-30 19:52:58]   Facebook page tags don't survive the Make route — add them by hand: https://www.facebook.com/reel/1710498890827388
+[2026-12-30 19:52:58]   Instagram user tags: [{"username": "thecork50131"}]
+[2026-12-30 19:52:58]   no location on this row
+[2026-12-30 19:53:44]   first comment confirmed on Instagram too.
+[2026-12-30 19:55:16]   auto Instagram STORY published for the 2026-12-30 reel.
+[2026-12-30 19:55:16] POSTED [DWR Music] 2026-12-30 both -> FB(make):1710498890827388, IG:17920188021489940, igcmt:18021432128975256, IGstory:18139576303679938
+[2026-12-30 19:55:16] Queue updated (1 row(s) changed, 418 rows saved).
+[2026-12-30 19:55:16] 
+[2026-12-30 19:55:16] @ MENTIONS: 1 post(s) went out with the tags stripped by Facebook.
+[2026-12-30 19:55:16]    Facebook removes API Page-mentions until the app passes App Review.
+[2026-12-30 19:55:16]    Open each link and tag by hand (about 20 seconds each):
+[2026-12-30 19:55:16]    - 2026-12-30  TOMORROW NIGHT: New Year's Eve at The Cork 50...  https://www.facebook.com/reel/1710498890827388  tag: 100063105555934, 61576707766244, 100090279583998, 100084492782075
