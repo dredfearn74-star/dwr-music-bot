@@ -4489,3 +4489,23 @@
 [2026-12-31 02:02:45] Nothing due today. Exiting cleanly.
 [2026-12-31 02:39:55] TOPUP MotiveAF already has a row for 2026-12-31 (status QUEUED). Standing down.
 [2026-12-31 02:39:55] Nothing due today. Exiting cleanly.
+[2026-12-31 09:50:15] TOPUP MotiveAF already has a row for 2026-12-31 (status QUEUED). Standing down.
+[2026-12-31 09:50:18]   first comment for 2026-12-31: New Year's Eve - Thu Dec 31, 9 PM to midnight, The Cork 50131, 6205 Merle Hay Rd Ste 130, Johnston | Event: https://www.facebook.com/events/2404377823707509 | Full song: https://youtu.be/lrMuzgiCsbw   (using the first_comment cell exactly as written)
+[2026-12-31 09:51:08]   Facebook post handed to Make.com (public route) for 2026-12-31: 4890947231185027
+[2026-12-31 09:51:09]   Facebook page tags don't survive the Make route — add them by hand: https://www.facebook.com/reel/4890947231185027
+[2026-12-31 09:51:09]   Instagram user tags: [{"username": "thecork50131"}, {"username": "theundergroundames"}]
+[2026-12-31 09:51:09]   no location on this row
+[2026-12-31 09:52:34]   first comment confirmed on Instagram too.
+[2026-12-31 09:53:49]   auto Instagram STORY published for the 2026-12-31 reel.
+[2026-12-31 09:53:49] POSTED [DWR Music] 2026-12-31 both -> FB(make):4890947231185027, IG:18495553105112235, igcmt:18105086591452709, IGstory:18114497390192761
+[2026-12-31 09:53:51]   first comment for 2026-12-31: Shirts: https://motiveaf.printify.me   (using the first_comment cell exactly as written)
+[2026-12-31 09:53:54]   Facebook post handed to Make.com (public route) for 2026-12-31: 1179462511909328_122178361185352686
+[2026-12-31 09:53:55]   no location on this row
+[2026-12-31 09:54:10]   first comment confirmed on Instagram too.
+[2026-12-31 09:54:10] POSTED [MotiveAF] 2026-12-31 both -> FB(make):1179462511909328_122178361185352686, IG:18450343138181270, igcmt:17885243925566901
+[2026-12-31 09:54:10] Queue updated (2 row(s) changed, 419 rows saved).
+[2026-12-31 09:54:10] 
+[2026-12-31 09:54:10] @ MENTIONS: 1 post(s) went out with the tags stripped by Facebook.
+[2026-12-31 09:54:10]    Facebook removes API Page-mentions until the app passes App Review.
+[2026-12-31 09:54:10]    Open each link and tag by hand (about 20 seconds each):
+[2026-12-31 09:54:10]    - 2026-12-31  TONIGHT: New Year's Eve at The Cork 50131 in ...  https://www.facebook.com/reel/4890947231185027  tag: 100063588653245, 100084492782075
