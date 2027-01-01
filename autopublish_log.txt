@@ -4524,3 +4524,5 @@
 [2026-12-31 19:49:48] Nothing due today. Exiting cleanly.
 [2026-12-31 20:48:08] TOPUP MotiveAF already has a row for 2026-12-31 (status POSTED). Standing down.
 [2026-12-31 20:48:08] Nothing due today. Exiting cleanly.
+[2027-01-01 01:14:15] TOPUP queue was dry for 2027-01-01 — recycled MotiveAF_071_Organs-Working-Overtime-Least-You-Could-Do-Be-Productive.jpg (first ran 2026-10-23, 70 days ago). 64 posts in the rotation.
+[2027-01-01 01:14:15] Nothing due today. Exiting cleanly.
