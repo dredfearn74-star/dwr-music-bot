@@ -4569,3 +4569,5 @@
 [2027-01-01 20:50:04] Nothing due today. Exiting cleanly.
 [2027-01-02 00:44:45] TOPUP queue was dry for 2027-01-02 — recycled MotiveAF_151_Only-Failure-Is-The-Unlearned-One.jpg (first ran 2026-10-24, 70 days ago). 64 posts in the rotation.
 [2027-01-02 00:44:45] Nothing due today. Exiting cleanly.
+[2027-01-02 01:18:50] TOPUP MotiveAF already has a row for 2027-01-02 (status QUEUED). Standing down.
+[2027-01-02 01:18:51] Nothing due today. Exiting cleanly.
