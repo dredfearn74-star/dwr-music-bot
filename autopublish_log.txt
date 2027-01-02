@@ -4567,3 +4567,5 @@
 [2027-01-01 19:53:57]    - 2027-01-01  Love Yourself (Justin Bieber cover), live at ...  https://www.facebook.com/reel/2367935843987139  tag: 100064802553841
 [2027-01-01 20:50:04] TOPUP MotiveAF already has a row for 2027-01-01 (status POSTED). Standing down.
 [2027-01-01 20:50:04] Nothing due today. Exiting cleanly.
+[2027-01-02 00:44:45] TOPUP queue was dry for 2027-01-02 — recycled MotiveAF_151_Only-Failure-Is-The-Unlearned-One.jpg (first ran 2026-10-24, 70 days ago). 64 posts in the rotation.
+[2027-01-02 00:44:45] Nothing due today. Exiting cleanly.
